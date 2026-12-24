@@ -479,7 +479,9 @@ class Kuramanime : MainAPI() {
                         url = iframeUrl,
                         referer = referer,
                         subtitleCallback = subtitleCallback,
-                        callback = callback,
+                        callback = { link ->
+                            if (emitted.add(link.url)) callback(link)
+                        },
                     )
                 }
 
