@@ -135,7 +135,13 @@ jobs:
           
           ./gradlew :Kuramanime:make
           find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
-          jq 'if any(.[]; .name == "Kuramanime") then map(if .name == "Kuramanime" then .version = 2 else . end) else error("Kuramanime entry missing from plugin index") end' \
+          plugin_file="$GITHUB_WORKSPACE/builds/Kuramanime.cs3"
+          plugin_hash="sha256-$(sha256sum "$plugin_file" | cut -d ' ' -f 1)"
+          plugin_size=$(wc -c < "$plugin_file")
+          plugin_version=$(sed -n 's/^version = \([0-9][0-9]*\)$/\1/p' Kuramanime/build.gradle.kts | head -1)
+          test -n "$plugin_version"
+          jq --arg file_hash "$plugin_hash" --argjson file_size "$plugin_size" --argjson version "$plugin_version" \
+            'if any(.[]; .name == "Kuramanime") then map(if .name == "Kuramanime" then (.version = $version | .fileHash = $file_hash | .fileSize = $file_size) else . end) else error("Kuramanime entry missing from plugin index") end' \
             "$GITHUB_WORKSPACE/builds/plugins.json" > "$GITHUB_WORKSPACE/builds/plugins.json.tmp"
           mv "$GITHUB_WORKSPACE/builds/plugins.json.tmp" "$GITHUB_WORKSPACE/builds/plugins.json"
           
