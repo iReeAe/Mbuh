@@ -1,5 +1,6 @@
 package com.kuramanime
 
+import com.fasterxml.jackson.annotation.JsonProperty
 import com.lagradost.cloudstream3.SubtitleFile
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.loadExtractor
@@ -8,6 +9,7 @@ import com.lagradost.cloudstream3.utils.ExtractorApi
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
 import com.lagradost.cloudstream3.utils.Qualities
 import com.lagradost.cloudstream3.utils.fixUrl
+import com.lagradost.cloudstream3.utils.parsedSafe
 import com.lagradost.cloudstream3.app
 import com.lagradost.cloudstream3.newSubtitleFile
 import com.lagradost.cloudstream3.extractors.AesHelper
@@ -104,4 +106,71 @@ class Kuramavip : ExtractorApi() {
             }
         )
     }
+}
+
+class Kuramadrive : ExtractorApi() {
+    override val name = "DriveKurama"
+    override val mainUrl = "https://kuramadrive.com"
+    override val requiresReferer = true
+
+    override suspend fun getUrl(
+        url: String,
+        referer: String?,
+        subtitleCallback: (SubtitleFile) -> Unit,
+        callback: (ExtractorLink) -> Unit,
+    ) {
+        val page = app.get(url, referer = referer)
+        val document = page.document
+        val title = document.selectFirst("title")?.text().orEmpty()
+        val csrfToken = document.selectFirst("meta[name=csrf-token]")?.attr("content")
+            ?.takeIf { it.isNotBlank() }
+            ?: throw IllegalStateException("Kuramadrive page is missing its CSRF token")
+        val route = document.selectFirst("input#routeCheckAvl")?.attr("value")
+            ?.takeIf { it.isNotBlank() }
+            ?: throw IllegalStateException("Kuramadrive page is missing its playback route")
+
+        val sourceUrl = app.get(
+            fixUrl(route),
+            headers = mapOf(
+                "X-Requested-With" to "XMLHttpRequest",
+                "X-CSRF-TOKEN" to csrfToken,
+            ),
+            referer = url,
+            cookies = page.cookies,
+        ).parsedSafe<Source>()?.url
+            ?.takeIf { it.isNotBlank() }
+            ?: throw IllegalStateException("Kuramadrive did not return a video URL")
+
+        val quality = Regex("""(\d{3,4})[pP]""")
+            .find(title)
+            ?.groupValues
+            ?.getOrNull(1)
+            ?.toIntOrNull()
+            ?: Qualities.Unknown.value
+        val playbackReferer = "$mainUrl/"
+
+        callback(
+            newExtractorLink(
+                source = name,
+                name = if (quality == Qualities.Unknown.value) name else "$name ${quality}p",
+                url = fixUrl(sourceUrl),
+                type = if (sourceUrl.contains(".m3u8", true)) {
+                    ExtractorLinkType.M3U8
+                } else {
+                    ExtractorLinkType.VIDEO
+                },
+            ) {
+                this.referer = playbackReferer
+                this.quality = quality
+                this.headers = mapOf(
+                    "Referer" to playbackReferer,
+                    "Origin" to mainUrl,
+                )
+            }
+        )
+    }
+
+    private data class Source(
+        @JsonProperty("url") val url: String? = null,
+    )
 }
