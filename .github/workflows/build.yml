@@ -146,10 +146,6 @@ jobs:
           git config --local user.email "actions@github.com"
           git config --local user.name "GitHub Actions"
           
-          # Ganti @builds dengan @build-${{ github.run_number }} pada manifest agar CDN jsDelivr selalu mengunduh biner segar tanpa cache
-          sed -i "s|@builds|@build-${{ github.run_number }}|g" plugins-jsdelivr.json
-          sed -i "s|@builds|@build-${{ github.run_number }}|g" repo-jsdelivr.json
-          
           git add -A
           
           plugins_list="${{ steps.source-changes.outputs.plugins }}"
@@ -178,13 +174,8 @@ jobs:
           done
 
           
-          # Purge semua file manifest/index di branch builds
-          echo "Purging manifest files..."
-          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/repo.json"
-          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/repo-jsdelivr.json"
-          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/xr3ed-jsdelivr.json"
+          echo "Purging plugin index..."
           curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/plugins.json"
-          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/plugins-jsdelivr.json"
           echo ""
           
           # Purge SEMUA file cs3 yang ada di builds branch agar tidak ada stale cache
