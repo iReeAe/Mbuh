@@ -133,9 +133,11 @@ jobs:
           cd src
           chmod +x gradlew
           
-          ./gradlew :Kuramanime:make makePluginsJson
+          ./gradlew :Kuramanime:make
           find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
-          cp build/plugins.json "$GITHUB_WORKSPACE/builds/plugins.json"
+          jq 'if any(.[]; .name == "Kuramanime") then map(if .name == "Kuramanime" then .version = 2 else . end) else error("Kuramanime entry missing from plugin index") end' \
+            "$GITHUB_WORKSPACE/builds/plugins.json" > "$GITHUB_WORKSPACE/builds/plugins.json.tmp"
+          mv "$GITHUB_WORKSPACE/builds/plugins.json.tmp" "$GITHUB_WORKSPACE/builds/plugins.json"
           
       - name: Push builds and Purge CDN Cache
         if: steps.source-changes.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'push'
