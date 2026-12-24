@@ -1,8 +1,6 @@
 name: Auto Sync and Build Extensions
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch:
   push:
     branches:
@@ -29,16 +27,6 @@ jobs:
         with:
           ref: builds
           path: builds
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-
-      - name: Run sync script
-        run: |
-          cd src
-          python sync_extensions.py
 
       - name: Check for source changes
         id: source-changes
@@ -148,8 +136,9 @@ jobs:
           # Debug: run compilation for UltimaBackup and log it
           ./gradlew :UltimaBackup:make > $GITHUB_WORKSPACE/builds/ultima_build.log 2>&1 || true
           
-          # Run custom build python script:
-          python build_plugins.py $GITHUB_WORKSPACE/builds
+          ./gradlew make makePluginsJson
+          find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \\
+          cp build/plugins.json "$GITHUB_WORKSPACE/builds/plugins.json"
           
       - name: Push builds and Purge CDN Cache
         if: steps.source-changes.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' || github.event_name == 'push'
@@ -192,11 +181,11 @@ jobs:
           
           # Purge semua file manifest/index di branch builds
           echo "Purging manifest files..."
-          curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/repo.json"
-          curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/repo-jsdelivr.json"
-          curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/xr3ed-jsdelivr.json"
-          curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/plugins.json"
-          curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/plugins-jsdelivr.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/repo.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/repo-jsdelivr.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/xr3ed-jsdelivr.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/plugins.json"
+          curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/plugins-jsdelivr.json"
           echo ""
           
           # Purge SEMUA file cs3 yang ada di builds branch agar tidak ada stale cache
@@ -204,7 +193,7 @@ jobs:
           for cs3file in $(git ls-files "*.cs3"); do
             clean=$(basename "$cs3file")
             echo "Purging: $clean"
-            curl -s "https://purge.jsdelivr.net/gh/xr3ed/xr3ed-Repo@builds/$clean"
+            curl -s "https://purge.jsdelivr.net/gh/iReeAe/Mbuh@builds/$clean"
             echo ""
           done
           
