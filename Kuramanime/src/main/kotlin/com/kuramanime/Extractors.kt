@@ -12,7 +12,6 @@ import com.lagradost.cloudstream3.app
 import com.lagradost.cloudstream3.newSubtitleFile
 import com.lagradost.cloudstream3.extractors.AesHelper
 import com.lagradost.cloudstream3.extractors.DoodLaExtractor
-import com.lagradost.cloudstream3.extractors.VidStack
 
 object KuramanimeExtractors {
     suspend fun loadKnownExtractor(
@@ -88,7 +87,7 @@ class Kuramavip : ExtractorApi() {
                 runCatching { AesHelper.decryptAES(encoded, "kiemtienmua911ca", iv) }.getOrNull()
             } ?: throw IllegalStateException("Failed to decrypt Kuramavip response")
 
-        val source = Regex(""""source"\s*:\s*"(.*?)"""")
+        val source = Regex("\"source\"\\s*:\\s*\"(.*?)\"")
             .find(decrypted)
             ?.groupValues
             ?.getOrNull(1)
@@ -96,11 +95,11 @@ class Kuramavip : ExtractorApi() {
             ?.takeIf { it.isNotBlank() }
             ?: throw IllegalStateException("Kuramavip response did not contain a video source")
 
-        val subtitleSection = Regex(""""subtitle"\s*:\s*\{(.*?)\}""", RegexOption.DOT_MATCHES_ALL)
+        val subtitleSection = Regex("\"subtitle\"\\s*:\\s*\\{(.*?)\\}", RegexOption.DOT_MATCHES_ALL)
             .find(decrypted)
             ?.groupValues
             ?.getOrNull(1)
-        val subtitlePattern = Regex(""""([^"\]+)"\s*:\s*"([^"]+)"""")
+        val subtitlePattern = Regex("\"([^\"]+)\"\\s*:\\s*\"([^\"]+)\"")
         subtitleSection?.let { section ->
             subtitlePattern.findAll(section).forEach { match ->
                 val language = match.groupValues[1]
