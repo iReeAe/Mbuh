@@ -358,22 +358,31 @@ class Kuramanime : MainAPI() {
                 return app.get(
                     authUrl,
                     headers = headers + extraHeaders,
-                    // Kuramanime kadang mengembalikan HTML (homepage) kalau referer bukan root.
                     referer = "$siteUrl/",
                     cookies = cookieJar,
                 ).text.trim()
             }
 
-            val first = attempt()
-            if (first.isNotBlank() && !first.looksLikeHtml()) return first
+            fun parseToken(response: String): String? {
+                if (response.isBlank() || response.looksLikeHtml()) return null
+                return Regex(""""token"\s*:\s*"([^"]+)"""")
+                    .find(response)
+                    ?.groupValues
+                    ?.getOrNull(1)
+                    ?.takeIf { it.isNotBlank() }
+                    ?: response
+                        .removeSurrounding("\"")
+                        .takeIf { it.isNotBlank() && !it.startsWith("{") }
+            }
 
-            val second = attempt(
+            parseToken(attempt())?.let { return it }
+
+            parseToken(attempt(
                 mapOf(
                     "X-Requested-With" to "XMLHttpRequest",
                     "Accept" to "text/plain,*/*",
                 )
-            )
-            if (second.isNotBlank() && !second.looksLikeHtml()) return second
+            ))?.let { return it }
 
             throw ErrorLoadingException("Missing page token")
         }
@@ -386,6 +395,9 @@ class Kuramanime : MainAPI() {
             val document = runCatching { pageResponse.document }.getOrElse {
                 Jsoup.parse(pageResponse.text, episodeUrl)
             }
+            val csrfToken = document.selectFirst("meta[name=csrf-token]")?.attr("content")
+                ?.takeIf { it.isNotBlank() }
+                ?: throw ErrorLoadingException("Missing CSRF token")
 
             val keepAliveUrl = document.selectFirst("#keepAliveTokenRoute")?.attr("value")
                 ?.ifBlank { null }
@@ -393,10 +405,12 @@ class Kuramanime : MainAPI() {
             val checkEpisodeUrl = document.selectFirst("#checkEp")?.attr("value")
                 ?.ifBlank { null }
                 ?: "${episodeUrl.trimEnd('/')}/check-episode"
-            val routeScriptName = document.selectFirst("[data-kk]")?.attr("data-kk")
+            val routeScriptName = document.selectFirst("div.col-lg-12.mt-3[data-kk]")?.attr("data-kk")
+                ?.ifBlank { null }
+                ?: document.selectFirst("[data-kk]")?.attr("data-kk")
                 ?.trim()
                 ?.ifBlank { null }
-            val availableServers = document.select("option[value]")
+            val availableServers = document.select("select#changeServer option[value]")
                 .mapNotNull { option ->
                     val value = option.attr("value").trim().ifBlank { return@mapNotNull null }
                     val label = option.text()
@@ -490,9 +504,11 @@ class Kuramanime : MainAPI() {
                 .ifBlank { "1" }
 
             val pageTokenHeaders = mapOf(
+                "X-CSRF-TOKEN" to csrfToken,
                 "X-Fuck-ID" to "$authKey:$authToken",
                 "X-Request-ID" to randomRequestId(),
                 "X-Request-Index" to "0",
+                "X-Requested-With" to "XMLHttpRequest",
             )
             val pageToken = fetchPageToken(
                 authUrl = buildAuthRoute(prefixAuth, authRoute),
@@ -523,6 +539,7 @@ class Kuramanime : MainAPI() {
                         data = mapOf("authorization" to LEVIATHAN_AUTHORIZATION),
                         headers = mapOf(
                             "Origin" to siteUrl,
+                            "X-CSRF-TOKEN" to csrfToken,
                             "X-Requested-With" to "XMLHttpRequest",
                         ),
                         referer = episodeUrl,
