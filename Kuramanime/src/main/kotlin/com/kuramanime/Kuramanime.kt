@@ -9,7 +9,7 @@ import org.jsoup.nodes.Element
 import kotlin.random.Random
 
 class Kuramanime : MainAPI() {
-    override var mainUrl = "https://v9.kuramanime.blog"
+    override var mainUrl = "https://v21.kuramanime.bet"
     override var name = "Kuramanime🥱"
     override var lang = "id"
     override val hasMainPage = true
@@ -147,7 +147,8 @@ class Kuramanime : MainAPI() {
         callback: (ExtractorLink) -> Unit
     ): Boolean {
         val episodeUrl = data.substringBefore("?")
-        val referer = episodeUrl.ifBlank { "$mainUrl/" }
+        val siteUrl = Regex("""^https?://[^/]+""").find(episodeUrl)?.value ?: mainUrl
+        val referer = episodeUrl.ifBlank { "$siteUrl/" }
         val emitted = linkedSetOf<String>()
 
         fun extractQuality(text: String): Int? {
@@ -181,7 +182,7 @@ class Kuramanime : MainAPI() {
                     this.referer = referer
                     headers = mapOf(
                         "Referer" to referer,
-                        "Origin" to mainUrl,
+                        "Origin" to siteUrl,
                     )
                 }
             )
@@ -276,9 +277,9 @@ class Kuramanime : MainAPI() {
             val cleanPrefix = prefix.trim().trim('/')
             val cleanRoute = route.trim().trimStart('/')
             return when {
-                cleanPrefix.isBlank() -> "$mainUrl/$cleanRoute"
-                cleanRoute.isBlank() -> "$mainUrl/$cleanPrefix"
-                else -> "$mainUrl/$cleanPrefix/$cleanRoute"
+                cleanPrefix.isBlank() -> "$siteUrl/$cleanRoute"
+                cleanRoute.isBlank() -> "$siteUrl/$cleanPrefix"
+                else -> "$siteUrl/$cleanPrefix/$cleanRoute"
             }
         }
 
@@ -306,7 +307,7 @@ class Kuramanime : MainAPI() {
                     authUrl,
                     headers = headers + extraHeaders,
                     // Kuramanime kadang mengembalikan HTML (homepage) kalau referer bukan root.
-                    referer = "$mainUrl/",
+                    referer = "$siteUrl/",
                     cookies = cookieJar,
                 ).text.trim()
             }
@@ -326,7 +327,7 @@ class Kuramanime : MainAPI() {
         }
 
         val nativeResolved = runCatching {
-            val pageResponse = app.get(episodeUrl, referer = "$mainUrl/")
+            val pageResponse = app.get(episodeUrl, referer = "$siteUrl/")
             val cookieJar = linkedMapOf<String, String>()
             mergeCookies(cookieJar, pageResponse.cookies)
 
@@ -336,7 +337,7 @@ class Kuramanime : MainAPI() {
 
             val keepAliveUrl = document.selectFirst("#keepAliveTokenRoute")?.attr("value")
                 ?.ifBlank { null }
-                ?: "$mainUrl/misc/token/keep-alive"
+                ?: "$siteUrl/misc/token/keep-alive"
             val checkEpisodeUrl = document.selectFirst("#checkEp")?.attr("value")
                 ?.ifBlank { null }
                 ?: "${episodeUrl.trimEnd('/')}/check-episode"
@@ -360,7 +361,7 @@ class Kuramanime : MainAPI() {
             val jsEnv = when {
                 !routeScriptName.isNullOrBlank() -> {
                     app.get(
-                        "$mainUrl/assets/js/$routeScriptName.js",
+                        "$siteUrl/assets/js/$routeScriptName.js",
                         referer = episodeUrl,
                         cookies = cookieJar,
                     ).also { mergeCookies(cookieJar, it.cookies) }.text
@@ -382,7 +383,7 @@ class Kuramanime : MainAPI() {
                         ?.getOrNull(1)
                         ?: throw ErrorLoadingException("Missing daily JS variable route")
                     app.get(
-                        "$mainUrl/assets/js/$parsedScriptName.js",
+                        "$siteUrl/assets/js/$parsedScriptName.js",
                         referer = episodeUrl,
                         cookies = cookieJar,
                     ).also { mergeCookies(cookieJar, it.cookies) }.text
@@ -453,7 +454,7 @@ class Kuramanime : MainAPI() {
                     secureUrl,
                     data = mapOf("authorization" to LEVIATHAN_AUTHORIZATION),
                     headers = mapOf(
-                        "Origin" to mainUrl,
+                        "Origin" to siteUrl,
                         "X-Requested-With" to "XMLHttpRequest",
                     ),
                     referer = episodeUrl,
@@ -486,7 +487,7 @@ class Kuramanime : MainAPI() {
             return true
         }
 
-        val fallbackResponse = app.get(episodeUrl, referer = "$mainUrl/")
+        val fallbackResponse = app.get(episodeUrl, referer = "$siteUrl/")
         val fallbackDocument = runCatching { fallbackResponse.document }.getOrElse {
             Jsoup.parse(fallbackResponse.text, episodeUrl)
         }
