@@ -344,7 +344,7 @@ class Kuramanime : MainAPI() {
             val routeScriptName = document.selectFirst("[data-kk]")?.attr("data-kk")
                 ?.trim()
                 ?.ifBlank { null }
-            val serverOptions = document.select("option[value]")
+            val availableServers = document.select("option[value]")
                 .mapNotNull { option ->
                     val value = option.attr("value").trim().ifBlank { return@mapNotNull null }
                     val label = option.text()
@@ -354,9 +354,16 @@ class Kuramanime : MainAPI() {
                     ServerOption(value, label)
                 }
                 .distinctBy { it.value.lowercase() }
-                .ifEmpty {
-                    listOf(ServerOption("kuramadrive", "Kuramadrive"))
-                }
+            val kuramadrive = availableServers.firstOrNull { server ->
+                "${server.value} ${server.label}"
+                    .filter { it.isLetterOrDigit() }
+                    .contains("kuramadrive", ignoreCase = true)
+            }
+            val serverOptions = when {
+                kuramadrive != null -> listOf(kuramadrive)
+                availableServers.isNotEmpty() -> availableServers
+                else -> listOf(ServerOption("kuramadrive", "Kuramadrive"))
+            }
 
             val jsEnv = when {
                 !routeScriptName.isNullOrBlank() -> {
