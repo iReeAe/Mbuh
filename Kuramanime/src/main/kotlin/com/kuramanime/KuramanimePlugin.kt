@@ -7,8 +7,8 @@ import com.lagradost.cloudstream3.plugins.Plugin
 @CloudstreamPlugin
 class KuramanimePlugin : Plugin() {
     override fun load(context: Context) {
-        registerMainAPI(Kuramanime())
-        registerExtractorAPI(MyvidplayAz())
         registerExtractorAPI(Kuramavip())
+        registerExtractorAPI(MyvidplayAz())
+        registerMainAPI(Kuramanime())
     }
 }
