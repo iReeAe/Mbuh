@@ -19,7 +19,7 @@
         "version": 25,
         "internalName": "AnichinMoe",
         "description": "Anichin Moe",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AnichinMoe.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnichinMoe.cs3",
         "name": "AnichinMoe"
     },
     {
@@ -40,7 +40,7 @@
         ],
         "version": 2,
         "internalName": "Animasu",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Animasu.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Animasu.cs3",
         "name": "Animasu"
     },
     {
@@ -62,7 +62,7 @@
         "version": 1,
         "internalName": "AnimexinProvider",
         "description": "AnimeXin",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AnimexinProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnimexinProvider.cs3",
         "name": "AnimexinProvider"
     },
     {
@@ -83,7 +83,7 @@
         ],
         "version": 1,
         "internalName": "AnixCafeProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AnixCafeProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnixCafeProvider.cs3",
         "name": "AnixCafeProvider"
     },
     {
@@ -105,7 +105,7 @@
         "version": 3,
         "internalName": "Anoboy",
         "description": "Anoboy",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Anoboy.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Anoboy.cs3",
         "name": "Anoboy"
     },
     {
@@ -127,7 +127,7 @@
         "version": 1,
         "internalName": "AuraTail",
         "description": "AuraTail Donghua",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AuraTail.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AuraTail.cs3",
         "name": "AuraTail"
     },
     {
@@ -148,7 +148,7 @@
         "version": 1,
         "internalName": "AutoEmbedProvider",
         "description": "AutoEmbed TMDB-backed movie and TV catalog provider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AutoEmbedProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AutoEmbedProvider.cs3",
         "name": "AutoEmbedProvider"
     },
     {
@@ -169,7 +169,7 @@
         "version": 14,
         "internalName": "AyoNonton",
         "description": "AyoNonton provider — evidence-based categories and HAR-aligned t21.press 540.php playback resolver",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/AyoNonton.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AyoNonton.cs3",
         "name": "AyoNonton"
     },
     {
@@ -189,7 +189,7 @@
         "version": 1,
         "internalName": "Azmovies",
         "description": "Azmovies",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Azmovies.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Azmovies.cs3",
         "name": "Azmovies"
     },
     {
@@ -209,7 +209,7 @@
         "version": 1,
         "internalName": "BstationProvider",
         "description": "Provider anime Bstation region Indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/BstationProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/BstationProvider.cs3",
         "name": "BstationProvider"
     },
     {
@@ -230,7 +230,7 @@
         "version": 7,
         "internalName": "CinemacityProvider",
         "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/CinemacityProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/CinemacityProvider.cs3",
         "name": "CinemacityProvider"
     },
     {
@@ -252,7 +252,7 @@
         "version": 2,
         "internalName": "Cinemax21Provider",
         "description": "CineMax21 — Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Cinemax21Provider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Cinemax21Provider.cs3",
         "name": "Cinemax21Provider"
     },
     {
@@ -274,7 +274,7 @@
         "version": 15,
         "internalName": "DonghuaID",
         "description": "DonghuaID - Download dan streaming donghua subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DonghuaID.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DonghuaID.cs3",
         "name": "DonghuaID"
     },
     {
@@ -297,7 +297,7 @@
         "version": 6,
         "internalName": "Donghub",
         "description": "Anime and Movies",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Donghub.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Donghub.cs3",
         "name": "Donghub"
     },
     {
@@ -319,7 +319,7 @@
         "version": 1,
         "internalName": "DrakoridProvider",
         "description": "Drakor.id",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DrakoridProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakoridProvider.cs3",
         "name": "DrakoridProvider"
     },
     {
@@ -341,9 +341,9 @@
         ],
         "version": 8,
         "internalName": "DrakorKita",
-        "jarUrl": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DrakorKita.jar",
+        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.jar",
         "description": "DrakorKita - drama Korea, series, dan movie subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DrakorKita.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.cs3",
         "name": "DrakorKita",
         "jarHash": "sha256-b1486136731b5177bc813c872a90ff444e861d1262a7fb30ca949717ad14f00b"
     },
@@ -366,7 +366,7 @@
         "version": 1,
         "internalName": "DramaIdProvider",
         "description": "DramaID",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DramaIdProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DramaIdProvider.cs3",
         "name": "DramaIdProvider"
     },
     {
@@ -388,7 +388,7 @@
         ],
         "version": 1,
         "internalName": "DubbindoProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DubbindoProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DubbindoProvider.cs3",
         "name": "DubbindoProvider"
     },
     {
@@ -410,7 +410,7 @@
         "version": 6,
         "internalName": "DuniaFilm21",
         "description": "DuniaFilm21 — source HAR-verified untuk movie LK21/Dunia21 dari 207.180.246.102 dengan homepage, genre, detail, resolver Minochinos/Morencius HLS, gdriveplayer multi-domain, dan encoded HLS player.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/DuniaFilm21.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DuniaFilm21.cs3",
         "name": "DuniaFilm21"
     },
     {
@@ -432,7 +432,7 @@
         "version": 16,
         "internalName": "Dutamovie",
         "description": "DutaMovie",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Dutamovie.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Dutamovie.cs3",
         "name": "Dutamovie"
     },
     {
@@ -454,7 +454,7 @@
         "version": 5,
         "internalName": "Film21",
         "description": "Film21 provider evidence-based dari tv13.filem21.net dengan homepage/category cards, search, detail movie/series, episode parser, dan playback resolver untuk Muvipro AJAX player tabs, iframe/player/direct media dari HAR/source aktif.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Film21.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Film21.cs3",
         "name": "Film21"
     },
     {
@@ -477,7 +477,7 @@
         "version": 3,
         "internalName": "FilmApik",
         "description": "Filmapik",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/FilmApik.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmApik.cs3",
         "name": "FilmApik"
     },
     {
@@ -499,7 +499,7 @@
         "version": 1,
         "internalName": "Filmkita",
         "description": "Filmkita",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Filmkita.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Filmkita.cs3",
         "name": "Filmkita"
     },
     {
@@ -520,7 +520,7 @@
         "version": 10,
         "internalName": "FilmLokal",
         "description": "FilmLokal provider split-structure dengan search fallback dan DooPlay/AJAX loadLinks untuk tv1.filmlokal.me.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/FilmLokal.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmLokal.cs3",
         "name": "FilmLokal"
     },
     {
@@ -541,7 +541,7 @@
         "version": 1,
         "internalName": "FreeReels",
         "description": "FreeReels short drama provider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/FreeReels.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FreeReels.cs3",
         "name": "FreeReels"
     },
     {
@@ -563,7 +563,7 @@
         "version": 3,
         "internalName": "Fufafilm",
         "description": "Fufafilm",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Fufafilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Fufafilm.cs3",
         "name": "Fufafilm"
     },
     {
@@ -584,7 +584,7 @@
         "version": 3,
         "internalName": "Funmovieslix",
         "description": "Indonesia Source",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Funmovieslix.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Funmovieslix.cs3",
         "name": "Funmovieslix"
     },
     {
@@ -605,7 +605,7 @@
         ],
         "version": 1,
         "internalName": "GojodesuProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/GojodesuProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GojodesuProvider.cs3",
         "name": "GojodesuProvider"
     },
     {
@@ -628,7 +628,7 @@
         "version": 18,
         "internalName": "GudangFilm",
         "description": "GudangFilm provider untuk domain aktif huazai6.com dengan detail movie/series valid dan resolver playback/download dari player sumber termasuk Upload18 dengan media header source-backed.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/GudangFilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GudangFilm.cs3",
         "name": "GudangFilm"
     },
     {
@@ -650,7 +650,7 @@
         "version": 1,
         "internalName": "Hidoristream",
         "description": "Hidoristream",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Hidoristream.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Hidoristream.cs3",
         "name": "Hidoristream"
     },
     {
@@ -672,9 +672,9 @@
         ],
         "version": 3,
         "internalName": "IdlixProvider",
-        "jarUrl": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/IdlixProvider.jar",
+        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.jar",
         "description": "Idlix — Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/IdlixProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.cs3",
         "name": "IdlixProvider",
         "jarHash": "sha256-56319c6ae4f4a35cef4b8fc5d1445d7d384bcd7019873451968cecce98903567"
     },
@@ -695,7 +695,7 @@
         "version": 3,
         "internalName": "IndoMax21Provider",
         "description": "IndoMax21 — Streaming Anime, Donghua, Hentai, Porn, Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/IndoMax21Provider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IndoMax21Provider.cs3",
         "name": "IndoMax21Provider"
     },
     {
@@ -715,7 +715,7 @@
         "version": 10,
         "internalName": "JavHey",
         "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/JavHey.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/JavHey.cs3",
         "name": "JavHey"
     },
     {
@@ -737,7 +737,7 @@
         "version": 5,
         "internalName": "Kawanfilm",
         "description": "Kawanfilm",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Kawanfilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kawanfilm.cs3",
         "name": "Kawanfilm"
     },
     {
@@ -758,7 +758,7 @@
         ],
         "version": 1,
         "internalName": "KazefuriProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/KazefuriProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KazefuriProvider.cs3",
         "name": "KazefuriProvider"
     },
     {
@@ -780,7 +780,7 @@
         "version": 4,
         "internalName": "Kissasian",
         "description": "Kissasian",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Kissasian.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kissasian.cs3",
         "name": "Kissasian"
     },
     {
@@ -802,7 +802,7 @@
         ],
         "version": 16,
         "internalName": "KisskhProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/KisskhProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KisskhProvider.cs3",
         "name": "KisskhProvider"
     },
     {
@@ -823,7 +823,7 @@
         "version": 9,
         "internalName": "Klikxxi",
         "description": "Klikxxi",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Klikxxi.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Klikxxi.cs3",
         "name": "Klikxxi"
     },
     {
@@ -844,7 +844,7 @@
         ],
         "version": 1,
         "internalName": "Kuramanime",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Kuramanime.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kuramanime.cs3",
         "name": "Kuramanime"
     },
     {
@@ -866,7 +866,7 @@
         "version": 1,
         "internalName": "KuronimeProvider",
         "description": "Kuronime",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/KuronimeProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KuronimeProvider.cs3",
         "name": "KuronimeProvider"
     },
     {
@@ -888,7 +888,7 @@
         "version": 3,
         "internalName": "Layarasia",
         "description": "Layarasia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Layarasia.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Layarasia.cs3",
         "name": "Layarasia"
     },
     {
@@ -909,7 +909,7 @@
         ],
         "version": 11,
         "internalName": "LayarKacaProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/LayarKacaProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarKacaProvider.cs3",
         "name": "LayarKacaProvider"
     },
     {
@@ -929,7 +929,7 @@
         "version": 4,
         "internalName": "LayarWarna21",
         "description": "LayarWarna21 provider RC v4: source-backed Muvipro flow with CloudStream API-compatible card metadata and local extractors.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/LayarWarna21.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarWarna21.cs3",
         "name": "LayarWarna21"
     },
     {
@@ -949,7 +949,7 @@
         "version": 4,
         "internalName": "Mangoporn",
         "description": "MangoPorn",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Mangoporn.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Mangoporn.cs3",
         "name": "Mangoporn"
     },
     {
@@ -970,7 +970,7 @@
         "version": 3,
         "internalName": "Melolo",
         "description": "Melolo short drama provider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Melolo.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melolo.cs3",
         "name": "Melolo"
     },
     {
@@ -992,7 +992,7 @@
         "version": 9,
         "internalName": "Melongmovie",
         "description": "Melongmovie",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Melongmovie.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melongmovie.cs3",
         "name": "Melongmovie"
     },
     {
@@ -1012,7 +1012,7 @@
         "version": 11,
         "internalName": "MissAv",
         "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/MissAv.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/MissAv.cs3",
         "name": "MissAv"
     },
     {
@@ -1034,7 +1034,7 @@
         ],
         "version": 9,
         "internalName": "Moviebox",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Moviebox.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Moviebox.cs3",
         "name": "Moviebox"
     },
     {
@@ -1055,7 +1055,7 @@
         ],
         "version": 1,
         "internalName": "NekokunProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NekokunProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NekokunProvider.cs3",
         "name": "NekokunProvider"
     },
     {
@@ -1078,7 +1078,7 @@
         "version": 1,
         "internalName": "NetMirrorProvider",
         "description": "NetMirror search and streaming provider with live playlist fallback.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NetMirrorProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NetMirrorProvider.cs3",
         "name": "NetMirrorProvider"
     },
     {
@@ -1100,7 +1100,7 @@
         "version": 10,
         "internalName": "Ngefilm",
         "description": "Ngefilm",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Ngefilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Ngefilm.cs3",
         "name": "Ngefilm"
     },
     {
@@ -1121,7 +1121,7 @@
         ],
         "version": 1,
         "internalName": "NimegamiProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NimegamiProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimegamiProvider.cs3",
         "name": "NimegamiProvider"
     },
     {
@@ -1143,7 +1143,7 @@
         "version": 7,
         "internalName": "NimeIndo",
         "description": "NimeIndo - Nonton streaming anime dan donghua subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NimeIndo.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimeIndo.cs3",
         "name": "NimeIndo"
     },
     {
@@ -1165,7 +1165,7 @@
         "version": 4,
         "internalName": "Nomat",
         "description": "Nomat",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Nomat.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Nomat.cs3",
         "name": "Nomat"
     },
     {
@@ -1186,7 +1186,7 @@
         ],
         "version": 22,
         "internalName": "NontonAnimeIDProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NontonAnimeIDProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonAnimeIDProvider.cs3",
         "name": "NontonAnimeIDProvider"
     },
     {
@@ -1208,7 +1208,7 @@
         "version": 6,
         "internalName": "NontonDrakor",
         "description": "Provider CloudStream untuk NontonDrakor / Drakor ID - film dan serial TV subtitle Indonesia.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/NontonDrakor.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonDrakor.cs3",
         "name": "NontonDrakor"
     },
     {
@@ -1229,9 +1229,9 @@
         ],
         "version": 1,
         "internalName": "OneTouchTV",
-        "jarUrl": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/OneTouchTV.jar",
+        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.jar",
         "description": "Asian Dramas",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/OneTouchTV.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.cs3",
         "name": "OneTouchTV",
         "jarHash": "sha256-677f1fa7c0f9524577f677b37be3b0b9b75703c9e932a9ac59f7d8903abba25b"
     },
@@ -1254,7 +1254,7 @@
         ],
         "version": 31,
         "internalName": "OploverzProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/OploverzProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OploverzProvider.cs3",
         "name": "OploverzProvider"
     },
     {
@@ -1276,7 +1276,7 @@
         "version": 15,
         "internalName": "Oppadrama",
         "description": "Oppadrama",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Oppadrama.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Oppadrama.cs3",
         "name": "Oppadrama"
     },
     {
@@ -1297,7 +1297,7 @@
         ],
         "version": 3,
         "internalName": "OtakudesuProvider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/OtakudesuProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OtakudesuProvider.cs3",
         "name": "OtakudesuProvider"
     },
     {
@@ -1318,7 +1318,7 @@
         "version": 8,
         "internalName": "Pencurimovie",
         "description": "Pencurimovie ",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Pencurimovie.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pencurimovie.cs3",
         "name": "Pencurimovie"
     },
     {
@@ -1339,7 +1339,7 @@
         "version": 1,
         "internalName": "Pmsm",
         "description": "PMSM (Pencuri Movie Sub Malay)",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Pmsm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pmsm.cs3",
         "name": "Pmsm"
     },
     {
@@ -1359,7 +1359,7 @@
         "version": 9,
         "internalName": "PODJAV",
         "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/PODJAV.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/PODJAV.cs3",
         "name": "PODJAV"
     },
     {
@@ -1379,7 +1379,7 @@
         "version": 10,
         "internalName": "Pornhub",
         "description": "Awas Jangan Coli Kawan",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Pornhub.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pornhub.cs3",
         "name": "Pornhub"
     },
     {
@@ -1401,7 +1401,7 @@
         "version": 8,
         "internalName": "Pusatfilm",
         "description": "PusatFilm - Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Pusatfilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pusatfilm.cs3",
         "name": "Pusatfilm"
     },
     {
@@ -1423,7 +1423,7 @@
         "version": 2,
         "internalName": "SaikoNime",
         "description": "SaikoNime - Platform Nonton Anime Subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/SaikoNime.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SaikoNime.cs3",
         "name": "SaikoNime"
     },
     {
@@ -1445,7 +1445,7 @@
         ],
         "version": 25,
         "internalName": "Samehadaku",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Samehadaku.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Samehadaku.cs3",
         "name": "Samehadaku"
     },
     {
@@ -1466,7 +1466,7 @@
         "version": 2,
         "internalName": "SarangFilm21",
         "description": "Provider CloudStream untuk SarangFilm21.",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/SarangFilm21.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SarangFilm21.cs3",
         "name": "SarangFilm21"
     },
     {
@@ -1487,7 +1487,7 @@
         "version": 1,
         "internalName": "Savefilm",
         "description": "Savefilm - Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Savefilm.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Savefilm.cs3",
         "name": "Savefilm"
     },
     {
@@ -1510,7 +1510,7 @@
         "version": 1,
         "internalName": "Sflix",
         "description": "Sflix - Movie & Series subtitle indonesia",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Sflix.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Sflix.cs3",
         "name": "Sflix"
     },
     {
@@ -1533,7 +1533,7 @@
         "version": 1,
         "internalName": "SontolFilmProvider",
         "description": "SontolFilm",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/SontolFilmProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SontolFilmProvider.cs3",
         "name": "SontolFilmProvider"
     },
     {
@@ -1557,7 +1557,7 @@
         "version": 237,
         "internalName": "SoraStream",
         "description": "#1 best extention based on MultiAPI",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/SoraStream.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SoraStream.cs3",
         "name": "SoraStream"
     },
     {
@@ -1578,7 +1578,7 @@
         "version": 6,
         "internalName": "Terbit21",
         "description": "Terbit21 - source movie dan tv series Indonesia berbasis evidence HAR",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Terbit21.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Terbit21.cs3",
         "name": "Terbit21"
     },
     {
@@ -1600,7 +1600,7 @@
         "version": 1,
         "internalName": "Winbu",
         "description": "Winbu",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Winbu.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Winbu.cs3",
         "name": "Winbu"
     },
     {
@@ -1620,7 +1620,7 @@
         "version": 9,
         "internalName": "Xhamster",
         "description": "Awas Jangan Coli Kawan",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/Xhamster.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Xhamster.cs3",
         "name": "Xhamster"
     },
     {
@@ -1641,7 +1641,7 @@
         "version": 1,
         "internalName": "YflixProvider",
         "description": "Yflix TMDB-backed movie and TV catalog provider",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/YflixProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/YflixProvider.cs3",
         "name": "YflixProvider"
     },
     {
@@ -1663,7 +1663,7 @@
         "version": 1,
         "internalName": "ZoronimeProvider",
         "description": "Zoronime",
-        "url": "https://raw.githubusercontent.com/MesraGames/Mesra_Stream/builds/ZoronimeProvider.cs3",
+        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/ZoronimeProvider.cs3",
         "name": "ZoronimeProvider"
     }
 ]
