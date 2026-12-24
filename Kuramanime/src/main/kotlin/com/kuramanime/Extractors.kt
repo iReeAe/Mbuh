@@ -1,6 +1,5 @@
 package com.kuramanime
 
-import com.fasterxml.jackson.annotation.JsonProperty
 import com.lagradost.cloudstream3.SubtitleFile
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.loadExtractor
@@ -9,7 +8,6 @@ import com.lagradost.cloudstream3.utils.ExtractorApi
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
 import com.lagradost.cloudstream3.utils.Qualities
 import com.lagradost.cloudstream3.utils.fixUrl
-import com.lagradost.cloudstream3.utils.parsedSafe
 import com.lagradost.cloudstream3.app
 import com.lagradost.cloudstream3.newSubtitleFile
 import com.lagradost.cloudstream3.extractors.AesHelper
@@ -129,7 +127,7 @@ class Kuramadrive : ExtractorApi() {
             ?.takeIf { it.isNotBlank() }
             ?: throw IllegalStateException("Kuramadrive page is missing its playback route")
 
-        val sourceUrl = app.get(
+        val sourceResponse = app.get(
             fixUrl(route),
             headers = mapOf(
                 "X-Requested-With" to "XMLHttpRequest",
@@ -137,7 +135,12 @@ class Kuramadrive : ExtractorApi() {
             ),
             referer = url,
             cookies = page.cookies,
-        ).parsedSafe<Source>()?.url
+        ).text
+        val sourceUrl = Regex("\"url\"\\s*:\\s*\"(.*?)\"")
+            .find(sourceResponse)
+            ?.groupValues
+            ?.getOrNull(1)
+            ?.replace("\\/", "/")
             ?.takeIf { it.isNotBlank() }
             ?: throw IllegalStateException("Kuramadrive did not return a video URL")
 
@@ -169,8 +172,4 @@ class Kuramadrive : ExtractorApi() {
             }
         )
     }
-
-    private data class Source(
-        @JsonProperty("url") val url: String? = null,
-    )
 }
