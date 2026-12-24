@@ -1,4 +1,4 @@
-name: Auto Sync and Build Extensions
+name: Build Cloudstream Extensions
 
 on:
   workflow_dispatch:
@@ -133,11 +133,8 @@ jobs:
           cd src
           chmod +x gradlew
           
-          # Debug: run compilation for UltimaBackup and log it
-          ./gradlew :UltimaBackup:make > $GITHUB_WORKSPACE/builds/ultima_build.log 2>&1 || true
-          
           ./gradlew make makePluginsJson
-          find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \\
+          find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
           cp build/plugins.json "$GITHUB_WORKSPACE/builds/plugins.json"
           
       - name: Push builds and Purge CDN Cache
