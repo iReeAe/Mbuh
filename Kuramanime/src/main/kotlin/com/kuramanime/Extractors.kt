@@ -16,32 +16,11 @@ import com.lagradost.cloudstream3.extractors.DoodLaExtractor
 object KuramanimeExtractors {
     suspend fun loadKnownExtractor(
         url: String,
-        serverName: String,
         referer: String,
         subtitleCallback: (SubtitleFile) -> Unit,
         callback: (ExtractorLink) -> Unit,
     ) {
-        loadExtractor(url, referer, subtitleCallback) { link ->
-            val finalName = if (link.name.equals(serverName, true)) {
-                link.name
-            } else {
-                "$serverName - ${link.name}"
-            }
-
-            callback(
-                newExtractorLink(
-                    source = link.source,
-                    name = finalName,
-                    url = link.url,
-                    type = link.type,
-                ) {
-                    this.referer = link.referer.takeIf { it.isNotBlank() } ?: referer
-                    this.quality = link.quality
-                    this.headers = link.headers
-                    this.extractorData = link.extractorData
-                }
-            )
-        }
+        loadExtractor(url, referer, subtitleCallback, callback)
     }
 }
 
