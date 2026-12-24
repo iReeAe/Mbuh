@@ -1,1669 +1,1669 @@
 [
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=%size%",
-        "fileHash": "sha256-0d2b3d123b824148ccbc19dfcb7ce1efa70abd9cc531588637cc59df4f1dfdd8",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 33832,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92",
-            "CodeSanzz"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "Cartoon"
-        ],
-        "version": 25,
-        "internalName": "AnichinMoe",
-        "description": "Anichin Moe",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnichinMoe.cs3",
-        "name": "AnichinMoe"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.animasu.top&size=%size%",
-        "fileHash": "sha256-958334bfd223aceeef4dff24421c50f84aeff85af29a2de78eb627585d7ad0ab",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 26049,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 2,
-        "internalName": "Animasu",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Animasu.cs3",
-        "name": "Animasu"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animexin.dev&size=%size%",
-        "fileHash": "sha256-93b47ed3c98a9caf125a6b290915a3e2579dcd6f1a450bfea86ab67d87f74576",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 27585,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 1,
-        "internalName": "AnimexinProvider",
-        "description": "AnimeXin",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnimexinProvider.cs3",
-        "name": "AnimexinProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anixcafe.com&size=%size%",
-        "fileHash": "sha256-c39f009948e8696710a48fe66a0db58ecb5e67ae962b7a015b3b41046490b977",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 27487,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "AnixCafeProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnixCafeProvider.cs3",
-        "name": "AnixCafeProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://anoboy.be&size=%size%",
-        "fileHash": "sha256-e3a0d3008da4a89afdd09dadd7df5fe62ec21cbe4857508afa2bde8d81565495",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 54637,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 3,
-        "internalName": "Anoboy",
-        "description": "Anoboy",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Anoboy.cs3",
-        "name": "Anoboy"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://auratail.vip&size=%size%",
-        "fileHash": "sha256-682542f513d1c5d0aed3f4b40f3b36ee53a93236a39bf643a3ee6b25d841d0b9",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 36267,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "AuraTail",
-        "description": "AuraTail Donghua",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AuraTail.cs3",
-        "name": "AuraTail"
-    },
-    {
-        "iconUrl": "https://www.themoviedb.org/favicon.ico",
-        "fileHash": "sha256-9e14503a571aa1e792cac885dfbf9716ab582aaf820f97bf9ab72bb0a2c0f3ec",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 63656,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "AutoEmbedProvider",
-        "description": "AutoEmbed TMDB-backed movie and TV catalog provider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AutoEmbedProvider.cs3",
-        "name": "AutoEmbedProvider"
-    },
-    {
-        "iconUrl": "https://ayononton.live/wp-content/themes/muvipro/images/favicon/96x96.png",
-        "fileHash": "sha256-92f4264cab752dc31f4b05ccadeaa087a4835493dca7329087e1e15f743def4e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 51659,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 14,
-        "internalName": "AyoNonton",
-        "description": "AyoNonton provider — evidence-based categories and HAR-aligned t21.press 540.php playback resolver",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AyoNonton.cs3",
-        "name": "AyoNonton"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://azmovies.to&size=%size%",
-        "fileHash": "sha256-d9fa1c99051b7f6cb708239927e9735ca642c59e7686d5628a55c78931c2f73b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 54792,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "Azmovies",
-        "description": "Azmovies",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Azmovies.cs3",
-        "name": "Azmovies"
-    },
-    {
-        "fileHash": "sha256-691b9febddd8756073dcdcbb6f0caffeda9489efe4e2c0b5c15b68f0384102e0",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 57659,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "OpenAI"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie"
-        ],
-        "version": 1,
-        "internalName": "BstationProvider",
-        "description": "Provider anime Bstation region Indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/BstationProvider.cs3",
-        "name": "BstationProvider"
-    },
-    {
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Cinemacity.png",
-        "fileHash": "sha256-16b868c19965faec57112ddb0069061a0475cf74afd5aa33283afbdbc107f6b9",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 55046,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 7,
-        "internalName": "CinemacityProvider",
-        "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/CinemacityProvider.cs3",
-        "name": "CinemacityProvider"
-    },
-    {
-        "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
-        "fileHash": "sha256-b83b63b8b32670228ab4752d1ba18b660b71d8eb9331333e94c862a4f2094234",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 241073,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Miku"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 2,
-        "internalName": "Cinemax21Provider",
-        "description": "CineMax21 — Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Cinemax21Provider.cs3",
-        "name": "Cinemax21Provider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuaid.live/&size=%size%",
-        "fileHash": "sha256-58e34688a73cfcb7b19ecbafbbcebbf9e496b3ce2af9259875625c272409c469",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 60163,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 15,
-        "internalName": "DonghuaID",
-        "description": "DonghuaID - Download dan streaming donghua subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DonghuaID.cs3",
-        "name": "DonghuaID"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
-        "fileHash": "sha256-101455e5ff9f27b77928538e11f74f96eab1edab621d603c6ec8fa9b0e85b617",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 18879,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92",
-            "CodeSannz"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "Cartoon"
-        ],
-        "version": 6,
-        "internalName": "Donghub",
-        "description": "Anime and Movies",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Donghub.cs3",
-        "name": "Donghub"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drakorid.co&size=%size%",
-        "fileHash": "sha256-4720b9922153bf5409695bab136a1a41c336fd1831d556d011cd9068b9f67127",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 23342,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Codex"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "DrakoridProvider",
-        "description": "Drakor.id",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakoridProvider.cs3",
-        "name": "DrakoridProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=drakor.kita.mobi&sz=%size%",
-        "jarFileSize": 198036,
-        "fileHash": "sha256-56a17298db87fc45990a0f6e32f036fa1650c8469197310268cf79bbd0528496",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 53119,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 8,
-        "internalName": "DrakorKita",
-        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.jar",
-        "description": "DrakorKita - drama Korea, series, dan movie subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.cs3",
-        "name": "DrakorKita",
-        "jarHash": "sha256-b1486136731b5177bc813c872a90ff444e861d1262a7fb30ca949717ad14f00b"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama-id.com&size=%size%",
-        "fileHash": "sha256-df24fd082a4baaed4843b6969825de293167a1e894ea3d51277a9f2a8647cf0d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 43119,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "DramaIdProvider",
-        "description": "DramaID",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DramaIdProvider.cs3",
-        "name": "DramaIdProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dubbindo.site&size=%size%",
-        "fileHash": "sha256-0dc4ee23709252d9a8a5305a348e8b5fd83b679453882e5340bd8e03c51aff3f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 16712,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AnimeMovie",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "DubbindoProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DubbindoProvider.cs3",
-        "name": "DubbindoProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=207.180.246.102&sz=%size%",
-        "fileHash": "sha256-c797f714278c8a6b5737bc18846551054d21f28898fc51fa29127361b45d84e2",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 46910,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 6,
-        "internalName": "DuniaFilm21",
-        "description": "DuniaFilm21 — source HAR-verified untuk movie LK21/Dunia21 dari 207.180.246.102 dengan homepage, genre, detail, resolver Minochinos/Morencius HLS, gdriveplayer multi-domain, dan encoded HLS player.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DuniaFilm21.cs3",
-        "name": "DuniaFilm21"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://justilien.com&size=%size%",
-        "fileHash": "sha256-58f060c03586cfafe5a5d423389e8782a00627ca651cf9507933581ecf58e114",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 38147,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 16,
-        "internalName": "Dutamovie",
-        "description": "DutaMovie",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Dutamovie.cs3",
-        "name": "Dutamovie"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tv13.filem21.net&sz=%size%",
-        "fileHash": "sha256-26da714c37169bc3d8a90c653871675381ec64ac118f70ac8c8334b407d7d8c7",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 42112,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 5,
-        "internalName": "Film21",
-        "description": "Film21 provider evidence-based dari tv13.filem21.net dengan homepage/category cards, search, detail movie/series, episode parser, dan playback resolver untuk Muvipro AJAX player tabs, iframe/player/direct media dari HAR/source aktif.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Film21.cs3",
-        "name": "Film21"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmapik.singles&size=%size%",
-        "fileHash": "sha256-fbae7b4ff70151b1e80111ea6a4c2072e5e7b8d17e48e7f1c77a25e989d0421b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 28573,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92",
-            "CodeSanzz"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 3,
-        "internalName": "FilmApik",
-        "description": "Filmapik",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmApik.cs3",
-        "name": "FilmApik"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s3.iix.llc&size=%size%",
-        "fileHash": "sha256-fddd9c06eb4f47aae94fe608cb615588ef2b013e3f9aaf4a9df2a96ee0590bde",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 25724,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "Filmkita",
-        "description": "Filmkita",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Filmkita.cs3",
-        "name": "Filmkita"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tv1.filmlokal.me&sz=256",
-        "fileHash": "sha256-e7bd97e6450c4eeeabd3ba885372ba08d88b7c2341ad40bcf6f884af4dd78446",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 57529,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 10,
-        "internalName": "FilmLokal",
-        "description": "FilmLokal provider split-structure dengan search fallback dan DooPlay/AJAX loadLinks untuk tv1.filmlokal.me.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmLokal.cs3",
-        "name": "FilmLokal"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://free-reels.com&size=%size%",
-        "fileHash": "sha256-282a18c68f209e63f97d11db0e460ba42876d38d1c3ac77e0242b1c439bf7613",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 73401,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "FreeReels",
-        "description": "FreeReels short drama provider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FreeReels.cs3",
-        "name": "FreeReels"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fufafilm.com&size=%size%",
-        "fileHash": "sha256-49dae01c104440e244a19b5c5c15e158eaed067d4f31c285fdcf165dd22410e0",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 27853,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 3,
-        "internalName": "Fufafilm",
-        "description": "Fufafilm",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Fufafilm.cs3",
-        "name": "Fufafilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://funmovieslix.com&size=%size%",
-        "fileHash": "sha256-d920bf2f48a58209a1b109ea7f6b00ef8d5893d2027090e464356e2e950c831a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 38653,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 3,
-        "internalName": "Funmovieslix",
-        "description": "Indonesia Source",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Funmovieslix.cs3",
-        "name": "Funmovieslix"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gojodesu.com&size=%size%",
-        "fileHash": "sha256-662634edf2ecb676aed832463e3e0cc43d238670bb9bac9fefcb2f1dff1f8c9d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 25434,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "GojodesuProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GojodesuProvider.cs3",
-        "name": "GojodesuProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=www.huazai6.com&sz=%size%",
-        "fileHash": "sha256-028cb7ca3e51d2fdd50a1dcdfcfbaaf5bc87c9d0201de665cae3e8e96bd04981",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 56529,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag",
-            "BetbetMiro"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 18,
-        "internalName": "GudangFilm",
-        "description": "GudangFilm provider untuk domain aktif huazai6.com dengan detail movie/series valid dan resolver playback/download dari player sumber termasuk Upload18 dengan media header source-backed.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GudangFilm.cs3",
-        "name": "GudangFilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v8.hidoristream.online&size=%size%",
-        "fileHash": "sha256-dc7705f69a5cd2825d013ab787da3f326c6862a23c866c07dcba3117eef8f0ee",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 60680,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "Hidoristream",
-        "description": "Hidoristream",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Hidoristream.cs3",
-        "name": "Hidoristream"
-    },
-    {
-        "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
-        "jarFileSize": 193613,
-        "fileHash": "sha256-36e198bce7d1d971af02baf784f34aa0ffb4992556392b2939d1ad5e51767e4e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 49048,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Miku"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "AsianDrama"
-        ],
-        "version": 3,
-        "internalName": "IdlixProvider",
-        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.jar",
-        "description": "Idlix — Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.cs3",
-        "name": "IdlixProvider",
-        "jarHash": "sha256-56319c6ae4f4a35cef4b8fc5d1445d7d384bcd7019873451968cecce98903567"
-    },
-    {
-        "iconUrl": "https://homecookingrocks.com/wp-content/uploads/2024/10/cropped-indomax21-favicon-color-1.png",
-        "fileHash": "sha256-c6bf0c183001b1a3835aa86a9b9594509986956146ed4124f8ad8f34667c5802",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 26044,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Miku"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 3,
-        "internalName": "IndoMax21Provider",
-        "description": "IndoMax21 — Streaming Anime, Donghua, Hentai, Porn, Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IndoMax21Provider.cs3",
-        "name": "IndoMax21Provider"
-    },
-    {
-        "iconUrl": "https://missav.ws/missav/logo-square.png",
-        "fileHash": "sha256-e4b0b71509d37ffdde2c09f1dfb9141ac6e4458462e33a96542edc20b6547e60",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 22994,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Anomali"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 10,
-        "internalName": "JavHey",
-        "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/JavHey.cs3",
-        "name": "JavHey"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tv2.kawanfilm21.co&size=%size%",
-        "fileHash": "sha256-8c40b3cb053472646a066076ceaa28a94998f61e1426f33ae094224e8bbed39e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 30414,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 5,
-        "internalName": "Kawanfilm",
-        "description": "Kawanfilm",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kawanfilm.cs3",
-        "name": "Kawanfilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sv4.kazefuri.cloud&size=%size%",
-        "fileHash": "sha256-3c2999fa645e25dad4a2de99eaac19d9ddc6801ef1beed6fed8ab0cc9c8ca076",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 42727,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "KazefuriProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KazefuriProvider.cs3",
-        "name": "KazefuriProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kissasian.cam&size=%size%",
-        "fileHash": "sha256-9cafca270c37af846fa9010d06586f036adc7d341677819d0c431a11108139ee",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 30743,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "Kissasian",
-        "description": "Kissasian",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kissasian.cs3",
-        "name": "Kissasian"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kisskh.ovh&size=%size%",
-        "fileHash": "sha256-1450cccbab896cca042f29847379842360040792c72b5b3eb3d6a98bb8e64f43",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 31820,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Anime",
-            "Movie"
-        ],
-        "version": 16,
-        "internalName": "KisskhProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KisskhProvider.cs3",
-        "name": "KisskhProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://klikxxi.fit&size=%size%",
-        "fileHash": "sha256-db80ef7ec40c579ca46e9a3d0ad6eabd397c887da5e7dce1ee268c5de19ec3af",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 21030,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 9,
-        "internalName": "Klikxxi",
-        "description": "Klikxxi",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Klikxxi.cs3",
-        "name": "Klikxxi"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v17.kuramanime.ink&size=%size%",
-        "fileHash": "sha256-4bef94e6dc842c29d8704346ad44f92556390afdae2e9d87b3737850c5c418b6",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 53625,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 2,
-        "internalName": "Kuramanime",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kuramanime.cs3",
-        "name": "Kuramanime"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.sbs&size=%size%",
-        "fileHash": "sha256-205a4b1d2219eef7a6a50925e15b5f40b604de984e42d54345704350267d061b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 37491,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 1,
-        "internalName": "KuronimeProvider",
-        "description": "Kuronime",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KuronimeProvider.cs3",
-        "name": "KuronimeProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://layarasia.site&size=%size%",
-        "fileHash": "sha256-0ec0273da4e131f0c6da56663dcd02637de9b5bc529fa7eba1bae188aca90b63",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 27084,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 3,
-        "internalName": "Layarasia",
-        "description": "Layarasia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Layarasia.cs3",
-        "name": "Layarasia"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tv7.lk21.am.in&sz=%size%",
-        "fileHash": "sha256-4b1399c3e5731fe8b8fd9bff4c557d096469ddaeec513907723f33cffa64805a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 32151,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated,Phisher98"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 11,
-        "internalName": "LayarKacaProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarKacaProvider.cs3",
-        "name": "LayarKacaProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hisgloryco.com&sz=%size%",
-        "fileHash": "sha256-7abd143367c5ad5c3c297d0c626f23057ca85c7fb3ca4883efa9ed11616cadc6",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 27224,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "LayarWarna21",
-        "description": "LayarWarna21 provider RC v4: source-backed Muvipro flow with CloudStream API-compatible card metadata and local extractors.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarWarna21.cs3",
-        "name": "LayarWarna21"
-    },
-    {
-        "iconUrl": "http://mangoporn.net/wp-content/uploads/2024/07/mangoporn.net_.png",
-        "fileHash": "sha256-2ecd7d90e02d21f925452d195f092881dd35a74134a0f3a3aef678c82461122d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 19068,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Anomali"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 4,
-        "internalName": "Mangoporn",
-        "description": "MangoPorn",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Mangoporn.cs3",
-        "name": "Mangoporn"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://melolo.com&size=%size%",
-        "fileHash": "sha256-67530906a4cae2e41bf1076a377f5539d4f36064408b1534c748202836bdf6e9",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 32419,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 3,
-        "internalName": "Melolo",
-        "description": "Melolo short drama provider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melolo.cs3",
-        "name": "Melolo"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tv11.melongmovies.com&size=%size%",
-        "fileHash": "sha256-d2d51df32b0c4e27be11c4cffc03a22f74bb424142a44401269739afa3f6d376",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 22565,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 9,
-        "internalName": "Melongmovie",
-        "description": "Melongmovie",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melongmovie.cs3",
-        "name": "Melongmovie"
-    },
-    {
-        "iconUrl": "https://missav.ws/missav/logo-square.png",
-        "fileHash": "sha256-42dd84d4ed52d9e7402109614b12d71b7fe397c919b78cdcfd64193cff5ba1d6",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 17777,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Anomali"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 11,
-        "internalName": "MissAv",
-        "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/MissAv.cs3",
-        "name": "MissAv"
-    },
-    {
-        "iconUrl": "https://moviebox.ph/favicon.ico",
-        "fileHash": "sha256-af0c123ce450a6357ce7a2d2586ad25188d6f5145d3ef71de559ec433d9ef75a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 31524,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Hexated"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 9,
-        "internalName": "Moviebox",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Moviebox.cs3",
-        "name": "Moviebox"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nekokun.my.id&size=%size%",
-        "fileHash": "sha256-8a393d0b2023a5811eae32ededb20ee06e8965e4ee31b66af2578370824bbbd5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 29433,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "NekokunProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NekokunProvider.cs3",
-        "name": "NekokunProvider"
-    },
-    {
-        "iconUrl": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/refs/heads/master/Netmirror/logo.jpeg",
-        "fileHash": "sha256-4226abf39dd9e6982d9579cac53d2eecaa8defb9a37a8315e619327e0d84011f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 53516,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "NetMirrorProvider",
-        "description": "NetMirror search and streaming provider with live playlist fallback.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NetMirrorProvider.cs3",
-        "name": "NetMirrorProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://new18.ngefilm.site&size=%size%",
-        "fileHash": "sha256-78f55f54d58f534542b015eb4267c2b58d7d26b0c746973ec1ac5192890bb7ee",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 23764,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 10,
-        "internalName": "Ngefilm",
-        "description": "Ngefilm",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Ngefilm.cs3",
-        "name": "Ngefilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nimegami.id&size=%size%",
-        "fileHash": "sha256-65fd6c474488596999dc521c405ec8ba2b6a8a148d8e3d450e3f097dbe76c6bf",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 38053,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "NimegamiProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimegamiProvider.cs3",
-        "name": "NimegamiProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=v1.nimeindo.org&sz=128",
-        "fileHash": "sha256-ac5cc98fd06becc793f4d426bd2ff84319918196fdd0bd02560084beef3e1e89",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 49807,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 7,
-        "internalName": "NimeIndo",
-        "description": "NimeIndo - Nonton streaming anime dan donghua subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimeIndo.cs3",
-        "name": "NimeIndo"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nomat.site&size=%size%",
-        "fileHash": "sha256-1bb987add854edc2f61320a57d3547bd5d60073686cb3fd11e2d872996452520",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 17458,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "Nomat",
-        "description": "Nomat",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Nomat.cs3",
-        "name": "Nomat"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s11.nontonanimeid.boats&size=%size%",
-        "fileHash": "sha256-cd55f7202ada3735940f097870f1e247ea4d7afd08debaf0de080ef13e5d4a39",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 59056,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated, Duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 22,
-        "internalName": "NontonAnimeIDProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonAnimeIDProvider.cs3",
-        "name": "NontonAnimeIDProvider"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=nonton.drakor-id.top&sz=%size%",
-        "fileHash": "sha256-a6056ea7c035dee54ebb8b6ccce3960ac6575627f6d882abc5cf0bea078993d5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 56436,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 6,
-        "internalName": "NontonDrakor",
-        "description": "Provider CloudStream untuk NontonDrakor / Drakor ID - film dan serial TV subtitle Indonesia.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonDrakor.cs3",
-        "name": "NontonDrakor"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
-        "jarFileSize": 166595,
-        "fileHash": "sha256-e3ee8e73f5df87d67cca13e2fddf01e876930db4bb2e8aa1e801ec880f6e1b34",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 37380,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "OneTouchTV",
-        "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.jar",
-        "description": "Asian Dramas",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.cs3",
-        "name": "OneTouchTV",
-        "jarHash": "sha256-677f1fa7c0f9524577f677b37be3b0b9b75703c9e932a9ac59f7d8903abba25b"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anime.oploverz.ac&size=%size%",
-        "fileHash": "sha256-10ab8128cb3c6c25210809d5eda2e284d3f028f1b8a59603e7056af0c2c63f39",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 26944,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92",
-            "CodeSanzz"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 31,
-        "internalName": "OploverzProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OploverzProvider.cs3",
-        "name": "OploverzProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.243&size=%size%",
-        "fileHash": "sha256-70f329360cd9c0a912b46473782e55d675deb3a1ebe30297325960e76079fb90",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 21909,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 15,
-        "internalName": "Oppadrama",
-        "description": "Oppadrama",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Oppadrama.cs3",
-        "name": "Oppadrama"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://otakudesu.cloud&size=%size%",
-        "fileHash": "sha256-fba709f51421c57232a04098206eafb05d36702989cfc8de06f7b6d4217b0ff8",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 25749,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 3,
-        "internalName": "OtakudesuProvider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OtakudesuProvider.cs3",
-        "name": "OtakudesuProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww03.pencurimovie.bond&size=%size%",
-        "fileHash": "sha256-86061670a28645bac4a8feed3adf08df3c40ca4bbdf7deef184af527b6777612",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 15312,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Phisher98"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 8,
-        "internalName": "Pencurimovie",
-        "description": "Pencurimovie ",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pencurimovie.cs3",
-        "name": "Pencurimovie"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
-        "fileHash": "sha256-7b25a50714127723a3e4c885ead6a47dbd0adc94c0b190afc1a9ab39f03eba96",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 31246,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "Pmsm",
-        "description": "PMSM (Pencuri Movie Sub Malay)",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pmsm.cs3",
-        "name": "Pmsm"
-    },
-    {
-        "iconUrl": "https://podjav.tv/wp-content/uploads/2025/02/favicon-podjav.ico",
-        "fileHash": "sha256-6f6ead90bc4984069474ebb88540581cd5e95e36ee5cc915f4e757497ff30c3d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 21144,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Anomali"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 9,
-        "internalName": "PODJAV",
-        "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/PODJAV.cs3",
-        "name": "PODJAV"
-    },
-    {
-        "iconUrl": "https://www.pornhub.com/favicon.ico",
-        "fileHash": "sha256-41848aaa748cded61a405bb80c1477f9c755c40ba5e63a2bffece0d2330b2428",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 18539,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "aldey84"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 10,
-        "internalName": "Pornhub",
-        "description": "Awas Jangan Coli Kawan",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pornhub.cs3",
-        "name": "Pornhub"
-    },
-    {
-        "fileHash": "sha256-b25be9d1b8214e82ae21bfea971d5cee0f369e2a0976458f5a72f86103f04fca",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 41400,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie",
-            "Anime"
-        ],
-        "version": 8,
-        "internalName": "Pusatfilm",
-        "description": "PusatFilm - Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pusatfilm.cs3",
-        "name": "Pusatfilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://saikonime.ink&size=%size%",
-        "fileHash": "sha256-d8648d83d7e3d1e750e2a6e63988baf8de461615fe070fff3b172015e8170348",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 42018,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 2,
-        "internalName": "SaikoNime",
-        "description": "SaikoNime - Platform Nonton Anime Subtitle Indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SaikoNime.cs3",
-        "name": "SaikoNime"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.samehadaku.how&size=%size%",
-        "fileHash": "sha256-7c6ecee00e6e308efc5ee774d10b0d375b2b84f7540687906c0b48b0745e0845",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 17272,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92",
-            "CodeSanzz"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 25,
-        "internalName": "Samehadaku",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Samehadaku.cs3",
-        "name": "Samehadaku"
-    },
-    {
-        "iconUrl": "https://ui-avatars.com/api/?name=SarangFilm21&background=111111&color=ff0000&size=256&font-size=0.45",
-        "fileHash": "sha256-0c0230f3752178c71d5f975f6d31203e0d2bd6b84bdfaf5a44fae5e20052519b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 41380,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "RavenX"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 2,
-        "internalName": "SarangFilm21",
-        "description": "Provider CloudStream untuk SarangFilm21.",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SarangFilm21.cs3",
-        "name": "SarangFilm21"
-    },
-    {
-        "fileHash": "sha256-110572b5276b3cac0f42f1cc10774750e5eb3a34b43deed2babe80fe8cb3578b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 24449,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Asm0d3usX"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "Savefilm",
-        "description": "Savefilm - Streaming Movie and TV Series",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Savefilm.cs3",
-        "name": "Savefilm"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sflix.film&size=%size%",
-        "fileHash": "sha256-7a5b0455866f8bf1592ff04b761fb12ed18a5f5317cd53829cc8023618c567dd",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 36366,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "Sflix",
-        "description": "Sflix - Movie & Series subtitle indonesia",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Sflix.cs3",
-        "name": "Sflix"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sontolfilm.com&size=%size%",
-        "fileHash": "sha256-3d13b0d1d83178e26cabadecedadf920af87aae4a810ae22971499c6c8e9e679",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 25377,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 1,
-        "internalName": "SontolFilmProvider",
-        "description": "SontolFilm",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SontolFilmProvider.cs3",
-        "name": "SontolFilmProvider"
-    },
-    {
-        "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
-        "fileHash": "sha256-d16c6392106f050c11dbb446d4c434c52e13445bd51e9efc5c62d9d7d2c70b8a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 181807,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Hexated",
-            "Sora"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Anime",
-            "Movie"
-        ],
-        "version": 237,
-        "internalName": "SoraStream",
-        "description": "#1 best extention based on MultiAPI",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SoraStream.cs3",
-        "name": "SoraStream"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=162.244.95.227&sz=%size%",
-        "fileHash": "sha256-4eb7dd3193b5817aeecf492bc224855ee2b6b7a8b707358ee2b389847a74839c",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 46108,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "sad25kag"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 6,
-        "internalName": "Terbit21",
-        "description": "Terbit21 - source movie dan tv series Indonesia berbasis evidence HAR",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Terbit21.cs3",
-        "name": "Terbit21"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://winbu.net&size=%size%",
-        "fileHash": "sha256-2e6536d45d2241e8dd5d1671d2ae5f7571c242aa0c0b7f43ff7229f15da7f60c",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 33574,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "Anime",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "Winbu",
-        "description": "Winbu",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Winbu.cs3",
-        "name": "Winbu"
-    },
-    {
-        "iconUrl": "https://static.xhpingcdn.com/xh-mobile/images/favicon/favicon-v2-512x512.png?v=1",
-        "fileHash": "sha256-49d2888fe5343994eb726fc21283891b5f841ba732a89cfe59c29b1cb17c7848",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 16028,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Anomali"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 9,
-        "internalName": "Xhamster",
-        "description": "Awas Jangan Coli Kawan",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Xhamster.cs3",
-        "name": "Xhamster"
-    },
-    {
-        "iconUrl": "https://yflix.to/favicon.ico",
-        "fileHash": "sha256-11f3411baff73502f1c6b8686bd9f581885b21c2fb5b4e2bb533c0f2b9ac7e9e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 54057,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "YflixProvider",
-        "description": "Yflix TMDB-backed movie and TV catalog provider",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/YflixProvider.cs3",
-        "name": "YflixProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://zoronime.online&size=%size%",
-        "fileHash": "sha256-774c4ed890469cc263a9b9162d1df99104b92e8bb0dc7dedcc1497aab7f91b5a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-        "fileSize": 38388,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 1,
-        "internalName": "ZoronimeProvider",
-        "description": "Zoronime",
-        "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/ZoronimeProvider.cs3",
-        "name": "ZoronimeProvider"
-    }
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=%size%",
+    "fileHash": "sha256-0d2b3d123b824148ccbc19dfcb7ce1efa70abd9cc531588637cc59df4f1dfdd8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 33832,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 25,
+    "internalName": "AnichinMoe",
+    "description": "Anichin Moe",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnichinMoe.cs3",
+    "name": "AnichinMoe"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.animasu.top&size=%size%",
+    "fileHash": "sha256-958334bfd223aceeef4dff24421c50f84aeff85af29a2de78eb627585d7ad0ab",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 26049,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Animasu",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Animasu.cs3",
+    "name": "Animasu"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animexin.dev&size=%size%",
+    "fileHash": "sha256-93b47ed3c98a9caf125a6b290915a3e2579dcd6f1a450bfea86ab67d87f74576",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 27585,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "AnimexinProvider",
+    "description": "AnimeXin",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnimexinProvider.cs3",
+    "name": "AnimexinProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anixcafe.com&size=%size%",
+    "fileHash": "sha256-c39f009948e8696710a48fe66a0db58ecb5e67ae962b7a015b3b41046490b977",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 27487,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "AnixCafeProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AnixCafeProvider.cs3",
+    "name": "AnixCafeProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://anoboy.be&size=%size%",
+    "fileHash": "sha256-e3a0d3008da4a89afdd09dadd7df5fe62ec21cbe4857508afa2bde8d81565495",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 54637,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 3,
+    "internalName": "Anoboy",
+    "description": "Anoboy",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Anoboy.cs3",
+    "name": "Anoboy"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://auratail.vip&size=%size%",
+    "fileHash": "sha256-682542f513d1c5d0aed3f4b40f3b36ee53a93236a39bf643a3ee6b25d841d0b9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 36267,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "AuraTail",
+    "description": "AuraTail Donghua",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AuraTail.cs3",
+    "name": "AuraTail"
+  },
+  {
+    "iconUrl": "https://www.themoviedb.org/favicon.ico",
+    "fileHash": "sha256-9e14503a571aa1e792cac885dfbf9716ab582aaf820f97bf9ab72bb0a2c0f3ec",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 63656,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "AutoEmbedProvider",
+    "description": "AutoEmbed TMDB-backed movie and TV catalog provider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AutoEmbedProvider.cs3",
+    "name": "AutoEmbedProvider"
+  },
+  {
+    "iconUrl": "https://ayononton.live/wp-content/themes/muvipro/images/favicon/96x96.png",
+    "fileHash": "sha256-92f4264cab752dc31f4b05ccadeaa087a4835493dca7329087e1e15f743def4e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 51659,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 14,
+    "internalName": "AyoNonton",
+    "description": "AyoNonton provider — evidence-based categories and HAR-aligned t21.press 540.php playback resolver",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/AyoNonton.cs3",
+    "name": "AyoNonton"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://azmovies.to&size=%size%",
+    "fileHash": "sha256-d9fa1c99051b7f6cb708239927e9735ca642c59e7686d5628a55c78931c2f73b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 54792,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Azmovies",
+    "description": "Azmovies",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Azmovies.cs3",
+    "name": "Azmovies"
+  },
+  {
+    "fileHash": "sha256-691b9febddd8756073dcdcbb6f0caffeda9489efe4e2c0b5c15b68f0384102e0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 57659,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "OpenAI"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "BstationProvider",
+    "description": "Provider anime Bstation region Indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/BstationProvider.cs3",
+    "name": "BstationProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Cinemacity.png",
+    "fileHash": "sha256-16b868c19965faec57112ddb0069061a0475cf74afd5aa33283afbdbc107f6b9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 55046,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "CinemacityProvider",
+    "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/CinemacityProvider.cs3",
+    "name": "CinemacityProvider"
+  },
+  {
+    "iconUrl": "https://klikxxi.me/wp-content/uploads/2024/02/cropped-site-icon.png",
+    "fileHash": "sha256-b83b63b8b32670228ab4752d1ba18b660b71d8eb9331333e94c862a4f2094234",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 241073,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Miku"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 2,
+    "internalName": "Cinemax21Provider",
+    "description": "CineMax21 — Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Cinemax21Provider.cs3",
+    "name": "Cinemax21Provider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuaid.live/&size=%size%",
+    "fileHash": "sha256-58e34688a73cfcb7b19ecbafbbcebbf9e496b3ce2af9259875625c272409c469",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 60163,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 15,
+    "internalName": "DonghuaID",
+    "description": "DonghuaID - Download dan streaming donghua subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DonghuaID.cs3",
+    "name": "DonghuaID"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
+    "fileHash": "sha256-101455e5ff9f27b77928538e11f74f96eab1edab621d603c6ec8fa9b0e85b617",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 18879,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92",
+      "CodeSannz"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 6,
+    "internalName": "Donghub",
+    "description": "Anime and Movies",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Donghub.cs3",
+    "name": "Donghub"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drakorid.co&size=%size%",
+    "fileHash": "sha256-4720b9922153bf5409695bab136a1a41c336fd1831d556d011cd9068b9f67127",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 23342,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Codex"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "DrakoridProvider",
+    "description": "Drakor.id",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakoridProvider.cs3",
+    "name": "DrakoridProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=drakor.kita.mobi&sz=%size%",
+    "jarFileSize": 198036,
+    "fileHash": "sha256-56a17298db87fc45990a0f6e32f036fa1650c8469197310268cf79bbd0528496",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 53119,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DrakorKita",
+    "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.jar",
+    "description": "DrakorKita - drama Korea, series, dan movie subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DrakorKita.cs3",
+    "name": "DrakorKita",
+    "jarHash": "sha256-b1486136731b5177bc813c872a90ff444e861d1262a7fb30ca949717ad14f00b"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama-id.com&size=%size%",
+    "fileHash": "sha256-df24fd082a4baaed4843b6969825de293167a1e894ea3d51277a9f2a8647cf0d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 43119,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "DramaIdProvider",
+    "description": "DramaID",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DramaIdProvider.cs3",
+    "name": "DramaIdProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dubbindo.site&size=%size%",
+    "fileHash": "sha256-0dc4ee23709252d9a8a5305a348e8b5fd83b679453882e5340bd8e03c51aff3f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 16712,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AnimeMovie",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "DubbindoProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DubbindoProvider.cs3",
+    "name": "DubbindoProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=207.180.246.102&sz=%size%",
+    "fileHash": "sha256-c797f714278c8a6b5737bc18846551054d21f28898fc51fa29127361b45d84e2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 46910,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 6,
+    "internalName": "DuniaFilm21",
+    "description": "DuniaFilm21 — source HAR-verified untuk movie LK21/Dunia21 dari 207.180.246.102 dengan homepage, genre, detail, resolver Minochinos/Morencius HLS, gdriveplayer multi-domain, dan encoded HLS player.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/DuniaFilm21.cs3",
+    "name": "DuniaFilm21"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://justilien.com&size=%size%",
+    "fileHash": "sha256-58f060c03586cfafe5a5d423389e8782a00627ca651cf9507933581ecf58e114",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 38147,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "Dutamovie",
+    "description": "DutaMovie",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Dutamovie.cs3",
+    "name": "Dutamovie"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv13.filem21.net&sz=%size%",
+    "fileHash": "sha256-26da714c37169bc3d8a90c653871675381ec64ac118f70ac8c8334b407d7d8c7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 42112,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "Film21",
+    "description": "Film21 provider evidence-based dari tv13.filem21.net dengan homepage/category cards, search, detail movie/series, episode parser, dan playback resolver untuk Muvipro AJAX player tabs, iframe/player/direct media dari HAR/source aktif.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Film21.cs3",
+    "name": "Film21"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmapik.singles&size=%size%",
+    "fileHash": "sha256-fbae7b4ff70151b1e80111ea6a4c2072e5e7b8d17e48e7f1c77a25e989d0421b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 28573,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 3,
+    "internalName": "FilmApik",
+    "description": "Filmapik",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmApik.cs3",
+    "name": "FilmApik"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s3.iix.llc&size=%size%",
+    "fileHash": "sha256-fddd9c06eb4f47aae94fe608cb615588ef2b013e3f9aaf4a9df2a96ee0590bde",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 25724,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Filmkita",
+    "description": "Filmkita",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Filmkita.cs3",
+    "name": "Filmkita"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv1.filmlokal.me&sz=256",
+    "fileHash": "sha256-e7bd97e6450c4eeeabd3ba885372ba08d88b7c2341ad40bcf6f884af4dd78446",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 57529,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "FilmLokal",
+    "description": "FilmLokal provider split-structure dengan search fallback dan DooPlay/AJAX loadLinks untuk tv1.filmlokal.me.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FilmLokal.cs3",
+    "name": "FilmLokal"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://free-reels.com&size=%size%",
+    "fileHash": "sha256-282a18c68f209e63f97d11db0e460ba42876d38d1c3ac77e0242b1c439bf7613",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 73401,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "FreeReels",
+    "description": "FreeReels short drama provider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/FreeReels.cs3",
+    "name": "FreeReels"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fufafilm.com&size=%size%",
+    "fileHash": "sha256-49dae01c104440e244a19b5c5c15e158eaed067d4f31c285fdcf165dd22410e0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 27853,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 3,
+    "internalName": "Fufafilm",
+    "description": "Fufafilm",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Fufafilm.cs3",
+    "name": "Fufafilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://funmovieslix.com&size=%size%",
+    "fileHash": "sha256-d920bf2f48a58209a1b109ea7f6b00ef8d5893d2027090e464356e2e950c831a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 38653,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "Funmovieslix",
+    "description": "Indonesia Source",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Funmovieslix.cs3",
+    "name": "Funmovieslix"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gojodesu.com&size=%size%",
+    "fileHash": "sha256-662634edf2ecb676aed832463e3e0cc43d238670bb9bac9fefcb2f1dff1f8c9d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 25434,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "GojodesuProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GojodesuProvider.cs3",
+    "name": "GojodesuProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.huazai6.com&sz=%size%",
+    "fileHash": "sha256-028cb7ca3e51d2fdd50a1dcdfcfbaaf5bc87c9d0201de665cae3e8e96bd04981",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 56529,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag",
+      "BetbetMiro"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 18,
+    "internalName": "GudangFilm",
+    "description": "GudangFilm provider untuk domain aktif huazai6.com dengan detail movie/series valid dan resolver playback/download dari player sumber termasuk Upload18 dengan media header source-backed.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/GudangFilm.cs3",
+    "name": "GudangFilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v8.hidoristream.online&size=%size%",
+    "fileHash": "sha256-dc7705f69a5cd2825d013ab787da3f326c6862a23c866c07dcba3117eef8f0ee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 60680,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "Hidoristream",
+    "description": "Hidoristream",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Hidoristream.cs3",
+    "name": "Hidoristream"
+  },
+  {
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
+    "jarFileSize": 193613,
+    "fileHash": "sha256-36e198bce7d1d971af02baf784f34aa0ffb4992556392b2939d1ad5e51767e4e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 49048,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Miku"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "IdlixProvider",
+    "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.jar",
+    "description": "Idlix — Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IdlixProvider.cs3",
+    "name": "IdlixProvider",
+    "jarHash": "sha256-56319c6ae4f4a35cef4b8fc5d1445d7d384bcd7019873451968cecce98903567"
+  },
+  {
+    "iconUrl": "https://homecookingrocks.com/wp-content/uploads/2024/10/cropped-indomax21-favicon-color-1.png",
+    "fileHash": "sha256-c6bf0c183001b1a3835aa86a9b9594509986956146ed4124f8ad8f34667c5802",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 26044,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Miku"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "IndoMax21Provider",
+    "description": "IndoMax21 — Streaming Anime, Donghua, Hentai, Porn, Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/IndoMax21Provider.cs3",
+    "name": "IndoMax21Provider"
+  },
+  {
+    "iconUrl": "https://missav.ws/missav/logo-square.png",
+    "fileHash": "sha256-e4b0b71509d37ffdde2c09f1dfb9141ac6e4458462e33a96542edc20b6547e60",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 22994,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "JavHey",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/JavHey.cs3",
+    "name": "JavHey"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tv2.kawanfilm21.co&size=%size%",
+    "fileHash": "sha256-8c40b3cb053472646a066076ceaa28a94998f61e1426f33ae094224e8bbed39e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 30414,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "Kawanfilm",
+    "description": "Kawanfilm",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kawanfilm.cs3",
+    "name": "Kawanfilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sv4.kazefuri.cloud&size=%size%",
+    "fileHash": "sha256-3c2999fa645e25dad4a2de99eaac19d9ddc6801ef1beed6fed8ab0cc9c8ca076",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 42727,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "KazefuriProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KazefuriProvider.cs3",
+    "name": "KazefuriProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kissasian.cam&size=%size%",
+    "fileHash": "sha256-9cafca270c37af846fa9010d06586f036adc7d341677819d0c431a11108139ee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 30743,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Kissasian",
+    "description": "Kissasian",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kissasian.cs3",
+    "name": "Kissasian"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kisskh.ovh&size=%size%",
+    "fileHash": "sha256-1450cccbab896cca042f29847379842360040792c72b5b3eb3d6a98bb8e64f43",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 31820,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "KisskhProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KisskhProvider.cs3",
+    "name": "KisskhProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://klikxxi.fit&size=%size%",
+    "fileHash": "sha256-db80ef7ec40c579ca46e9a3d0ad6eabd397c887da5e7dce1ee268c5de19ec3af",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 21030,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 9,
+    "internalName": "Klikxxi",
+    "description": "Klikxxi",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Klikxxi.cs3",
+    "name": "Klikxxi"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v17.kuramanime.ink&size=%size%",
+    "fileHash": "sha256-4bef94e6dc842c29d8704346ad44f92556390afdae2e9d87b3737850c5c418b6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 53625,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 2,
+    "internalName": "Kuramanime",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kuramanime.cs3",
+    "name": "Kuramanime"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.sbs&size=%size%",
+    "fileHash": "sha256-205a4b1d2219eef7a6a50925e15b5f40b604de984e42d54345704350267d061b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 37491,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "KuronimeProvider",
+    "description": "Kuronime",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/KuronimeProvider.cs3",
+    "name": "KuronimeProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://layarasia.site&size=%size%",
+    "fileHash": "sha256-0ec0273da4e131f0c6da56663dcd02637de9b5bc529fa7eba1bae188aca90b63",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 27084,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 3,
+    "internalName": "Layarasia",
+    "description": "Layarasia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Layarasia.cs3",
+    "name": "Layarasia"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv7.lk21.am.in&sz=%size%",
+    "fileHash": "sha256-4b1399c3e5731fe8b8fd9bff4c557d096469ddaeec513907723f33cffa64805a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 32151,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated,Phisher98"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 11,
+    "internalName": "LayarKacaProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarKacaProvider.cs3",
+    "name": "LayarKacaProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hisgloryco.com&sz=%size%",
+    "fileHash": "sha256-7abd143367c5ad5c3c297d0c626f23057ca85c7fb3ca4883efa9ed11616cadc6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 27224,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "LayarWarna21",
+    "description": "LayarWarna21 provider RC v4: source-backed Muvipro flow with CloudStream API-compatible card metadata and local extractors.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/LayarWarna21.cs3",
+    "name": "LayarWarna21"
+  },
+  {
+    "iconUrl": "http://mangoporn.net/wp-content/uploads/2024/07/mangoporn.net_.png",
+    "fileHash": "sha256-2ecd7d90e02d21f925452d195f092881dd35a74134a0f3a3aef678c82461122d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 19068,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 4,
+    "internalName": "Mangoporn",
+    "description": "MangoPorn",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Mangoporn.cs3",
+    "name": "Mangoporn"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://melolo.com&size=%size%",
+    "fileHash": "sha256-67530906a4cae2e41bf1076a377f5539d4f36064408b1534c748202836bdf6e9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 32419,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "Melolo",
+    "description": "Melolo short drama provider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melolo.cs3",
+    "name": "Melolo"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tv11.melongmovies.com&size=%size%",
+    "fileHash": "sha256-d2d51df32b0c4e27be11c4cffc03a22f74bb424142a44401269739afa3f6d376",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 22565,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 9,
+    "internalName": "Melongmovie",
+    "description": "Melongmovie",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Melongmovie.cs3",
+    "name": "Melongmovie"
+  },
+  {
+    "iconUrl": "https://missav.ws/missav/logo-square.png",
+    "fileHash": "sha256-42dd84d4ed52d9e7402109614b12d71b7fe397c919b78cdcfd64193cff5ba1d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 17777,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 11,
+    "internalName": "MissAv",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/MissAv.cs3",
+    "name": "MissAv"
+  },
+  {
+    "iconUrl": "https://moviebox.ph/favicon.ico",
+    "fileHash": "sha256-af0c123ce450a6357ce7a2d2586ad25188d6f5145d3ef71de559ec433d9ef75a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 31524,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 9,
+    "internalName": "Moviebox",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Moviebox.cs3",
+    "name": "Moviebox"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nekokun.my.id&size=%size%",
+    "fileHash": "sha256-8a393d0b2023a5811eae32ededb20ee06e8965e4ee31b66af2578370824bbbd5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 29433,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "NekokunProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NekokunProvider.cs3",
+    "name": "NekokunProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/refs/heads/master/Netmirror/logo.jpeg",
+    "fileHash": "sha256-4226abf39dd9e6982d9579cac53d2eecaa8defb9a37a8315e619327e0d84011f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 53516,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "NetMirrorProvider",
+    "description": "NetMirror search and streaming provider with live playlist fallback.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NetMirrorProvider.cs3",
+    "name": "NetMirrorProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://new18.ngefilm.site&size=%size%",
+    "fileHash": "sha256-78f55f54d58f534542b015eb4267c2b58d7d26b0c746973ec1ac5192890bb7ee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 23764,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 10,
+    "internalName": "Ngefilm",
+    "description": "Ngefilm",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Ngefilm.cs3",
+    "name": "Ngefilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nimegami.id&size=%size%",
+    "fileHash": "sha256-65fd6c474488596999dc521c405ec8ba2b6a8a148d8e3d450e3f097dbe76c6bf",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 38053,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "NimegamiProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimegamiProvider.cs3",
+    "name": "NimegamiProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.nimeindo.org&sz=128",
+    "fileHash": "sha256-ac5cc98fd06becc793f4d426bd2ff84319918196fdd0bd02560084beef3e1e89",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 49807,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 7,
+    "internalName": "NimeIndo",
+    "description": "NimeIndo - Nonton streaming anime dan donghua subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NimeIndo.cs3",
+    "name": "NimeIndo"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nomat.site&size=%size%",
+    "fileHash": "sha256-1bb987add854edc2f61320a57d3547bd5d60073686cb3fd11e2d872996452520",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 17458,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Nomat",
+    "description": "Nomat",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Nomat.cs3",
+    "name": "Nomat"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s11.nontonanimeid.boats&size=%size%",
+    "fileHash": "sha256-cd55f7202ada3735940f097870f1e247ea4d7afd08debaf0de080ef13e5d4a39",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 59056,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated, Duro92"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 22,
+    "internalName": "NontonAnimeIDProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonAnimeIDProvider.cs3",
+    "name": "NontonAnimeIDProvider"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nonton.drakor-id.top&sz=%size%",
+    "fileHash": "sha256-a6056ea7c035dee54ebb8b6ccce3960ac6575627f6d882abc5cf0bea078993d5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 56436,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "NontonDrakor",
+    "description": "Provider CloudStream untuk NontonDrakor / Drakor ID - film dan serial TV subtitle Indonesia.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/NontonDrakor.cs3",
+    "name": "NontonDrakor"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
+    "jarFileSize": 166595,
+    "fileHash": "sha256-e3ee8e73f5df87d67cca13e2fddf01e876930db4bb2e8aa1e801ec880f6e1b34",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 37380,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "OneTouchTV",
+    "jarUrl": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.jar",
+    "description": "Asian Dramas",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OneTouchTV.cs3",
+    "name": "OneTouchTV",
+    "jarHash": "sha256-677f1fa7c0f9524577f677b37be3b0b9b75703c9e932a9ac59f7d8903abba25b"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anime.oploverz.ac&size=%size%",
+    "fileHash": "sha256-10ab8128cb3c6c25210809d5eda2e284d3f028f1b8a59603e7056af0c2c63f39",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 26944,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 31,
+    "internalName": "OploverzProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OploverzProvider.cs3",
+    "name": "OploverzProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.243&size=%size%",
+    "fileHash": "sha256-70f329360cd9c0a912b46473782e55d675deb3a1ebe30297325960e76079fb90",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 21909,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 15,
+    "internalName": "Oppadrama",
+    "description": "Oppadrama",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Oppadrama.cs3",
+    "name": "Oppadrama"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://otakudesu.cloud&size=%size%",
+    "fileHash": "sha256-fba709f51421c57232a04098206eafb05d36702989cfc8de06f7b6d4217b0ff8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 25749,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 3,
+    "internalName": "OtakudesuProvider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/OtakudesuProvider.cs3",
+    "name": "OtakudesuProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww03.pencurimovie.bond&size=%size%",
+    "fileHash": "sha256-86061670a28645bac4a8feed3adf08df3c40ca4bbdf7deef184af527b6777612",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 15312,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Phisher98"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 8,
+    "internalName": "Pencurimovie",
+    "description": "Pencurimovie ",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pencurimovie.cs3",
+    "name": "Pencurimovie"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww192.pencurimoviesubmalay.motorcycles&size=%size%",
+    "fileHash": "sha256-7b25a50714127723a3e4c885ead6a47dbd0adc94c0b190afc1a9ab39f03eba96",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 31246,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Pmsm",
+    "description": "PMSM (Pencuri Movie Sub Malay)",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pmsm.cs3",
+    "name": "Pmsm"
+  },
+  {
+    "iconUrl": "https://podjav.tv/wp-content/uploads/2025/02/favicon-podjav.ico",
+    "fileHash": "sha256-6f6ead90bc4984069474ebb88540581cd5e95e36ee5cc915f4e757497ff30c3d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 21144,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 9,
+    "internalName": "PODJAV",
+    "description": "Best Japan AV porn site, free forever, high speed, no lag, over 100,000 videos, daily update, no ads while playing video.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/PODJAV.cs3",
+    "name": "PODJAV"
+  },
+  {
+    "iconUrl": "https://www.pornhub.com/favicon.ico",
+    "fileHash": "sha256-41848aaa748cded61a405bb80c1477f9c755c40ba5e63a2bffece0d2330b2428",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 18539,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "aldey84"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 10,
+    "internalName": "Pornhub",
+    "description": "Awas Jangan Coli Kawan",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pornhub.cs3",
+    "name": "Pornhub"
+  },
+  {
+    "fileHash": "sha256-b25be9d1b8214e82ae21bfea971d5cee0f369e2a0976458f5a72f86103f04fca",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 41400,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 8,
+    "internalName": "Pusatfilm",
+    "description": "PusatFilm - Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Pusatfilm.cs3",
+    "name": "Pusatfilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://saikonime.ink&size=%size%",
+    "fileHash": "sha256-d8648d83d7e3d1e750e2a6e63988baf8de461615fe070fff3b172015e8170348",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 42018,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 2,
+    "internalName": "SaikoNime",
+    "description": "SaikoNime - Platform Nonton Anime Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SaikoNime.cs3",
+    "name": "SaikoNime"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.samehadaku.how&size=%size%",
+    "fileHash": "sha256-7c6ecee00e6e308efc5ee774d10b0d375b2b84f7540687906c0b48b0745e0845",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 17272,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 25,
+    "internalName": "Samehadaku",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Samehadaku.cs3",
+    "name": "Samehadaku"
+  },
+  {
+    "iconUrl": "https://ui-avatars.com/api/?name=SarangFilm21&background=111111&color=ff0000&size=256&font-size=0.45",
+    "fileHash": "sha256-0c0230f3752178c71d5f975f6d31203e0d2bd6b84bdfaf5a44fae5e20052519b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 41380,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "RavenX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "SarangFilm21",
+    "description": "Provider CloudStream untuk SarangFilm21.",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SarangFilm21.cs3",
+    "name": "SarangFilm21"
+  },
+  {
+    "fileHash": "sha256-110572b5276b3cac0f42f1cc10774750e5eb3a34b43deed2babe80fe8cb3578b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 24449,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Asm0d3usX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Savefilm",
+    "description": "Savefilm - Streaming Movie and TV Series",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Savefilm.cs3",
+    "name": "Savefilm"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sflix.film&size=%size%",
+    "fileHash": "sha256-7a5b0455866f8bf1592ff04b761fb12ed18a5f5317cd53829cc8023618c567dd",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 36366,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "Sflix",
+    "description": "Sflix - Movie & Series subtitle indonesia",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Sflix.cs3",
+    "name": "Sflix"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sontolfilm.com&size=%size%",
+    "fileHash": "sha256-3d13b0d1d83178e26cabadecedadf920af87aae4a810ae22971499c6c8e9e679",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 25377,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 1,
+    "internalName": "SontolFilmProvider",
+    "description": "SontolFilm",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SontolFilmProvider.cs3",
+    "name": "SontolFilmProvider"
+  },
+  {
+    "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
+    "fileHash": "sha256-d16c6392106f050c11dbb446d4c434c52e13445bd51e9efc5c62d9d7d2c70b8a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 181807,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Hexated",
+      "Sora"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "version": 237,
+    "internalName": "SoraStream",
+    "description": "#1 best extention based on MultiAPI",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/SoraStream.cs3",
+    "name": "SoraStream"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=162.244.95.227&sz=%size%",
+    "fileHash": "sha256-4eb7dd3193b5817aeecf492bc224855ee2b6b7a8b707358ee2b389847a74839c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 46108,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "sad25kag"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 6,
+    "internalName": "Terbit21",
+    "description": "Terbit21 - source movie dan tv series Indonesia berbasis evidence HAR",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Terbit21.cs3",
+    "name": "Terbit21"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://winbu.net&size=%size%",
+    "fileHash": "sha256-2e6536d45d2241e8dd5d1671d2ae5f7571c242aa0c0b7f43ff7229f15da7f60c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 33574,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Winbu",
+    "description": "Winbu",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Winbu.cs3",
+    "name": "Winbu"
+  },
+  {
+    "iconUrl": "https://static.xhpingcdn.com/xh-mobile/images/favicon/favicon-v2-512x512.png?v=1",
+    "fileHash": "sha256-49d2888fe5343994eb726fc21283891b5f841ba732a89cfe59c29b1cb17c7848",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 16028,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Anomali"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 9,
+    "internalName": "Xhamster",
+    "description": "Awas Jangan Coli Kawan",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Xhamster.cs3",
+    "name": "Xhamster"
+  },
+  {
+    "iconUrl": "https://yflix.to/favicon.ico",
+    "fileHash": "sha256-11f3411baff73502f1c6b8686bd9f581885b21c2fb5b4e2bb533c0f2b9ac7e9e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 54057,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "YflixProvider",
+    "description": "Yflix TMDB-backed movie and TV catalog provider",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/YflixProvider.cs3",
+    "name": "YflixProvider"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://zoronime.online&size=%size%",
+    "fileHash": "sha256-774c4ed890469cc263a9b9162d1df99104b92e8bb0dc7dedcc1497aab7f91b5a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/iReeAe/Mbuh",
+    "fileSize": 38388,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "ZoronimeProvider",
+    "description": "Zoronime",
+    "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/ZoronimeProvider.cs3",
+    "name": "ZoronimeProvider"
+  }
 ]
