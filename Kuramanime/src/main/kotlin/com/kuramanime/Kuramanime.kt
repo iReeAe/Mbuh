@@ -477,7 +477,6 @@ class Kuramanime : MainAPI() {
                 if (!iframeUrl.isNullOrBlank()) {
                     KuramanimeExtractors.loadKnownExtractor(
                         url = iframeUrl,
-                        serverName = server.label,
                         referer = referer,
                         subtitleCallback = subtitleCallback,
                         callback = callback,
