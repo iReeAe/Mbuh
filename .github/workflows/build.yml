@@ -133,7 +133,7 @@ jobs:
           cd src
           chmod +x gradlew
           
-          ./gradlew make makePluginsJson
+          ./gradlew :Kuramanime:make makePluginsJson
           find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
           cp build/plugins.json "$GITHUB_WORKSPACE/builds/plugins.json"
           
