@@ -828,10 +828,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v17.kuramanime.ink&size=%size%",
-    "fileHash": "sha256-22a422c41021df5c81ab7878899ea0a7d5df80c136950633262f6033f8c9a768",
+    "fileHash": "sha256-9102baf581d61631cf5a6e3f15025464c28353b11e605cfae967b5d34fc26872",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/iReeAe/Mbuh",
-    "fileSize": 65746,
+    "fileSize": 67615,
     "status": 1,
     "language": "id",
     "authors": [
@@ -842,7 +842,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Kuramanime",
     "url": "https://raw.githubusercontent.com/iReeAe/Mbuh/builds/Kuramanime.cs3",
     "name": "Kuramanime"
