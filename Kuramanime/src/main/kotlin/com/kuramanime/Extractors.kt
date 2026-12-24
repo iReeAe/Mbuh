@@ -49,7 +49,7 @@ class Kuramavip : ExtractorApi() {
             .trim()
         if (hash.isBlank()) return
 
-        val requestReferer = referer?.takeIf { it.isNotBlank() } ?: url
+        val requestReferer = url.ifBlank { referer ?: "$mainUrl/" }
         val headers = mapOf(
             "User-Agent" to "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0",
             "Origin" to baseUrl,
