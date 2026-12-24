@@ -2,10 +2,12 @@ package com.kuramanime
 
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
+import com.lagradost.api.Log
 import com.lagradost.cloudstream3.utils.*
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
+import kotlinx.coroutines.CancellationException
 import kotlin.random.Random
 
 class Kuramanime : MainAPI() {
@@ -150,6 +152,57 @@ class Kuramanime : MainAPI() {
         val siteUrl = Regex("""^https?://[^/]+""").find(episodeUrl)?.value ?: mainUrl
         val referer = episodeUrl.ifBlank { "$siteUrl/" }
         val emitted = linkedSetOf<String>()
+        val processedEmbeds = linkedSetOf<String>()
+        val knownEmbedDomains = setOf(
+            "kuramadrive.com",
+            "linkbox.to",
+            "streamhide.to",
+            "nyomo.my.id",
+            "sunrong.my.id",
+            "kurama.rpmvip.com",
+            "myvidplay.com",
+        )
+
+        fun isKnownEmbedUrl(url: String): Boolean {
+            val host = Regex("""^https?://([^/:?#]+)""")
+                .find(url)
+                ?.groupValues
+                ?.getOrNull(1)
+                ?.lowercase()
+                ?: return false
+            return knownEmbedDomains.any { host == it || host.endsWith(".$it") }
+        }
+
+        suspend fun extractEmbed(url: String, serverName: String) {
+            if (url.isBlank() || !processedEmbeds.add(url)) return
+            val before = emitted.size
+            try {
+                KuramanimeExtractors.loadKnownExtractor(
+                    url = url,
+                    referer = referer,
+                    subtitleCallback = subtitleCallback,
+                    callback = { link ->
+                        if (emitted.add(link.url)) callback(link)
+                    },
+                )
+                if (emitted.size == before) {
+                    Log.e("Kuramanime", "$serverName extractor returned no playable links")
+                }
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Exception) {
+                Log.e("Kuramanime", "$serverName extractor failed: ${error.message}")
+            }
+        }
+
+        suspend fun extractEmbeds(document: Document, serverName: String) {
+            document.select("iframe[src], embed[src]").forEach { embed ->
+                val embedUrl = embed.attr("abs:src").ifBlank {
+                    fixUrlNull(embed.attr("src")).orEmpty()
+                }
+                extractEmbed(embedUrl, serverName)
+            }
+        }
 
         fun extractQuality(text: String): Int? {
             return Regex("""\b(2160|1440|1080|720|576|480|360|240)\b""")
@@ -221,33 +274,32 @@ class Kuramanime : MainAPI() {
                 listOf("data-src", "data-url").forEach { attr ->
                     val mediaUrl = element.attr("abs:$attr")
                         .ifBlank { fixUrlNull(element.attr(attr)).orEmpty() }
-                    if (!mediaUrl.contains(".m3u8", true) && !mediaUrl.contains(".mp4", true)) return@forEach
-                    val quality = extractQuality("${element.text()} ${element.className()} ${element.id()} $mediaUrl")
-                    emitLink(
-                        url = mediaUrl,
-                        name = "$serverName ${quality ?: "Auto"}${if (quality != null) "p" else ""}",
-                        quality = quality
-                    )
+                    if (mediaUrl.contains(".m3u8", true) || mediaUrl.contains(".mp4", true)) {
+                        val quality = extractQuality("${element.text()} ${element.className()} ${element.id()} $mediaUrl")
+                        emitLink(
+                            url = mediaUrl,
+                            name = "$serverName ${quality ?: "Auto"}${if (quality != null) "p" else ""}",
+                            quality = quality
+                        )
+                    } else if (isKnownEmbedUrl(mediaUrl)) {
+                        extractEmbed(mediaUrl, serverName)
+                    }
                 }
             }
 
             document.select("a[href]").forEach { anchor ->
                 val mediaUrl = anchor.attr("abs:href")
                     .ifBlank { fixUrlNull(anchor.attr("href")).orEmpty() }
-                if (
-                    !mediaUrl.contains(".m3u8", true) &&
-                    !mediaUrl.contains(".mp4", true) &&
-                    !mediaUrl.contains("my.id", true) &&
-                    !mediaUrl.contains("dropbox", true)
-                ) {
-                    return@forEach
+                if (mediaUrl.contains(".m3u8", true) || mediaUrl.contains(".mp4", true)) {
+                    val quality = extractQuality("${anchor.text()} ${anchor.className()} $mediaUrl")
+                    emitLink(
+                        url = mediaUrl,
+                        name = "$serverName ${quality ?: "Direct"}${if (quality != null) "p" else ""}",
+                        quality = quality
+                    )
+                } else if (isKnownEmbedUrl(mediaUrl) || mediaUrl.contains("dropbox", true)) {
+                    extractEmbed(mediaUrl, serverName)
                 }
-                val quality = extractQuality("${anchor.text()} ${anchor.className()} $mediaUrl")
-                emitLink(
-                    url = mediaUrl,
-                    name = "$serverName ${quality ?: "Direct"}${if (quality != null) "p" else ""}",
-                    quality = quality
-                )
             }
         }
 
@@ -326,7 +378,7 @@ class Kuramanime : MainAPI() {
             throw ErrorLoadingException("Missing page token")
         }
 
-        val nativeResolved = runCatching {
+        val nativeResolved = try {
             val pageResponse = app.get(episodeUrl, referer = "$siteUrl/")
             val cookieJar = linkedMapOf<String, String>()
             mergeCookies(cookieJar, pageResponse.cookies)
@@ -451,53 +503,51 @@ class Kuramanime : MainAPI() {
             val resolvedPage = Regex("""\d+""").find(pageNumber)?.value ?: "1"
 
             serverOptions.forEach { server ->
-                val secureUrl = buildString {
-                    append(episodeUrl)
-                    append("?")
-                    append(pageTokenKey)
-                    append("=")
-                    append(pageToken)
-                    append("&")
-                    append(streamServerKey)
-                    append("=")
-                    append(server.value)
-                    append("&page=")
-                    append(resolvedPage)
+                try {
+                    val secureUrl = buildString {
+                        append(episodeUrl)
+                        append("?")
+                        append(pageTokenKey)
+                        append("=")
+                        append(pageToken)
+                        append("&")
+                        append(streamServerKey)
+                        append("=")
+                        append(server.value)
+                        append("&page=")
+                        append(resolvedPage)
+                    }
+
+                    val secureResponse = app.post(
+                        secureUrl,
+                        data = mapOf("authorization" to LEVIATHAN_AUTHORIZATION),
+                        headers = mapOf(
+                            "Origin" to siteUrl,
+                            "X-Requested-With" to "XMLHttpRequest",
+                        ),
+                        referer = episodeUrl,
+                        cookies = cookieJar,
+                    ).also { mergeCookies(cookieJar, it.cookies) }
+
+                    val secureDocument = runCatching { secureResponse.document }.getOrElse {
+                        Jsoup.parse(secureResponse.text, secureUrl)
+                    }
+                    extractEmbeds(secureDocument, server.label)
+                    extractFromDocument(secureDocument, server.label)
+                    extractFromText(secureResponse.text, server.label)
+                } catch (error: CancellationException) {
+                    throw error
+                } catch (error: Exception) {
+                    Log.e("Kuramanime", "Stream server ${server.label} failed: ${error.message}")
                 }
-
-                val secureResponse = app.post(
-                    secureUrl,
-                    data = mapOf("authorization" to LEVIATHAN_AUTHORIZATION),
-                    headers = mapOf(
-                        "Origin" to siteUrl,
-                        "X-Requested-With" to "XMLHttpRequest",
-                    ),
-                    referer = episodeUrl,
-                    cookies = cookieJar,
-                ).also { mergeCookies(cookieJar, it.cookies) }
-
-                val secureDocument = runCatching { secureResponse.document }.getOrElse {
-                    Jsoup.parse(secureResponse.text, secureUrl)
-                }
-                val iframeUrl = secureDocument.selectFirst("iframe[src]")?.attr("abs:src")
-                    ?.ifBlank { null }
-
-                if (!iframeUrl.isNullOrBlank()) {
-                    KuramanimeExtractors.loadKnownExtractor(
-                        url = iframeUrl,
-                        referer = referer,
-                        subtitleCallback = subtitleCallback,
-                        callback = { link ->
-                            if (emitted.add(link.url)) callback(link)
-                        },
-                    )
-                }
-
-                extractFromDocument(secureDocument, server.label)
-                extractFromText(secureResponse.text, server.label)
             }
             emitted.isNotEmpty()
-        }.getOrDefault(false)
+        } catch (error: CancellationException) {
+            throw error
+        } catch (error: Exception) {
+            Log.e("Kuramanime", "Native link extraction failed: ${error.message}")
+            false
+        }
 
         if (nativeResolved) {
             return true
@@ -507,8 +557,12 @@ class Kuramanime : MainAPI() {
         val fallbackDocument = runCatching { fallbackResponse.document }.getOrElse {
             Jsoup.parse(fallbackResponse.text, episodeUrl)
         }
+        extractEmbeds(fallbackDocument, "Kuramanime")
         extractFromDocument(fallbackDocument)
         extractFromText(fallbackResponse.text)
+        if (emitted.isEmpty()) {
+            Log.e("Kuramanime", "No playable links found for episode")
+        }
         return emitted.isNotEmpty()
     }
 
