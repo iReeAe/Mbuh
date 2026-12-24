@@ -12,6 +12,10 @@ import com.lagradost.cloudstream3.app
 import com.lagradost.cloudstream3.newSubtitleFile
 import com.lagradost.cloudstream3.extractors.AesHelper
 import com.lagradost.cloudstream3.extractors.DoodLaExtractor
+import com.lagradost.cloudstream3.extractors.FilemoonV2
+import com.lagradost.cloudstream3.extractors.Filesim
+import com.lagradost.cloudstream3.extractors.Linkbox
+import com.lagradost.cloudstream3.extractors.StreamSB
 
 object KuramanimeExtractors {
     suspend fun loadKnownExtractor(
@@ -22,6 +26,23 @@ object KuramanimeExtractors {
     ) {
         loadExtractor(url, referer, subtitleCallback, callback)
     }
+}
+
+class KuramaLinkbox : Linkbox()
+
+class Streamhide : Filesim() {
+    override var name = "Streamhide"
+    override var mainUrl = "https://streamhide.to"
+}
+
+class Nyomo : StreamSB() {
+    override var name = "Nyomo"
+    override var mainUrl = "https://nyomo.my.id"
+}
+
+class Sunrong : FilemoonV2() {
+    override var name = "Sunrong"
+    override var mainUrl = "https://sunrong.my.id"
 }
 
 class MyvidplayAz : DoodLaExtractor() {

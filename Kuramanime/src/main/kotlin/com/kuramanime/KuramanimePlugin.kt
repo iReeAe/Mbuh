@@ -9,6 +9,10 @@ class KuramanimePlugin : Plugin() {
     override fun load(context: Context) {
         registerExtractorAPI(Kuramavip())
         registerExtractorAPI(Kuramadrive())
+        registerExtractorAPI(KuramaLinkbox())
+        registerExtractorAPI(Streamhide())
+        registerExtractorAPI(Nyomo())
+        registerExtractorAPI(Sunrong())
         registerExtractorAPI(MyvidplayAz())
         registerMainAPI(Kuramanime())
     }
