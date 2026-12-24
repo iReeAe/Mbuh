@@ -354,16 +354,24 @@ class Kuramanime : MainAPI() {
                     ServerOption(value, label)
                 }
                 .distinctBy { it.value.lowercase() }
-            val kuramadrive = availableServers.firstOrNull { server ->
-                "${server.value} ${server.label}"
+            val preferredServerNames = listOf(
+                "kuramadrive",
+                "linkbox",
+                "streamhide",
+                "nyomo",
+                "sunrong",
+            )
+            fun serverPriority(server: ServerOption): Int {
+                val normalizedName = "${server.value} ${server.label}"
                     .filter { it.isLetterOrDigit() }
-                    .contains("kuramadrive", ignoreCase = true)
+                    .lowercase()
+                return preferredServerNames.indexOfFirst { normalizedName.contains(it) }
+                    .takeIf { it >= 0 }
+                    ?: preferredServerNames.size
             }
-            val serverOptions = when {
-                kuramadrive != null -> listOf(kuramadrive)
-                availableServers.isNotEmpty() -> availableServers
-                else -> listOf(ServerOption("kuramadrive", "Kuramadrive"))
-            }
+            val serverOptions = availableServers
+                .sortedBy(::serverPriority)
+                .ifEmpty { listOf(ServerOption("kuramadrive", "Kuramadrive")) }
 
             val jsEnv = when {
                 !routeScriptName.isNullOrBlank() -> {
