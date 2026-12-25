@@ -14,6 +14,8 @@ class KuramanimePlugin : Plugin() {
         registerExtractorAPI(Nyomo())
         registerExtractorAPI(Sunrong())
         registerExtractorAPI(MyvidplayAz())
+        registerExtractorAPI(KuramaByse())
+        registerExtractorAPI(KuramaPlaymogo())
         registerMainAPI(Kuramanime())
     }
 }
