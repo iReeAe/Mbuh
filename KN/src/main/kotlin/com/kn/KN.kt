@@ -2,19 +2,19 @@
 package com.kn
 
 import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
 
-class KN : MainAPI() {
+class KNProvider : MainAPI() {
+
     override var name = "KN"
-    override var mainUrl = "https://anilist.co"
+    override var mainUrl = "https://v9.kuramanime.blog"
     override var lang = "id"
 
     override val hasMainPage = false
 
     override val supportedTypes = setOf(
         TvType.Anime,
-        TvType.OVA,
-        TvType.Movie
+        TvType.Movie,
+        TvType.OVA
     )
 
     override suspend fun search(
