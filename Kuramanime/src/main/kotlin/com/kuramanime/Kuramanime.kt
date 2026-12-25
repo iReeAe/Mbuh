@@ -1171,16 +1171,16 @@ class Kuramanime : MainAPI() {
                 "X-Request-Index" to "0",
                 "X-Requested-With" to "XMLHttpRequest",
             )
-            val pageToken = fetchPageToken(
-                authUrl = buildAuthRoute(prefixAuth, authRoute),
-                headers = pageTokenHeaders,
-                cookieJar = cookieJar,
-            )
-
             val resolvedPage = Regex("""\d+""").find(pageNumber)?.value ?: "1"
             Log.e("Kuramanime", "Server: ${serverOptions.map { "${it.value}=${it.label}" }}")
             serverOptions.forEach { server ->
+                val linksBeforeServer = emitted.size
                 try {
+                    val pageToken = fetchPageToken(
+                        authUrl = buildAuthRoute(prefixAuth, authRoute),
+                        headers = pageTokenHeaders + ("X-Request-ID" to randomRequestId()),
+                        cookieJar = cookieJar,
+                    )
                     val secureUrl = buildString {
                         append(episodeUrl)
                         append("?")
@@ -1219,6 +1219,7 @@ class Kuramanime : MainAPI() {
                 } catch (error: Exception) {
                     Log.e("Kuramanime", "Stream server ${server.label} failed: ${error.message}")
                 }
+                Log.e("Kuramanime", "${server.value}: +${emitted.size - linksBeforeServer} links")
             }
             emitted.isNotEmpty()
         } catch (error: CancellationException) {
