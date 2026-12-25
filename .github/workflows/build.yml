@@ -133,7 +133,7 @@ jobs:
           cd src
           chmod +x gradlew
           
-          ./gradlew :Kuramanime:make
+          ./gradlew :KN:make :Kuramanime:make
           find . -type f -path '*/build/*.cs3' -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
           plugin_file="$GITHUB_WORKSPACE/builds/Kuramanime.cs3"
           plugin_hash="sha256-$(sha256sum "$plugin_file" | cut -d ' ' -f 1)"
