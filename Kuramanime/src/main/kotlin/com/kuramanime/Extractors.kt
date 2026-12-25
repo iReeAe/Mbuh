@@ -25,7 +25,13 @@ object KuramanimeExtractors {
         subtitleCallback: (SubtitleFile) -> Unit,
         callback: (ExtractorLink) -> Unit,
     ) {
-        loadExtractor(url, referer, subtitleCallback, callback)
+        val host = Regex("""^https?://(?:www\.)?([^/:?#]+)""").find(url)?.groupValues?.get(1)
+        if (host.equals("kuramadrive.com", ignoreCase = true)) {
+            // Panggil extractor milik plugin ini, jangan sampai diambil plugin lain
+            Kuramadrive().getUrl(url, referer, subtitleCallback, callback)
+        } else {
+            loadExtractor(url, referer, subtitleCallback, callback)
+        }
     }
 }
 
