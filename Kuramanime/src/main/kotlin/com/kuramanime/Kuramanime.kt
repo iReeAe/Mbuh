@@ -513,10 +513,10 @@ class Kuramanime : MainAPI() {
                 "X-Requested-With" to "XMLHttpRequest",
             )
             val resolvedPage = Regex("""\d+""").find(pageNumber)?.value ?: "1"
-            Log.e("Kuramanime", "Available servers: ${serverOptions.map { it.value }}")
+            Log.e("Kuramanime", "Daftar server: ${serverOptions.map { it.value }}")
 
             serverOptions.forEach { server ->
-                val linksBeforeServer = emitted.size
+                val sebelum = emitted.size
                 try {
                     val pageToken = fetchPageToken(
                         authUrl = buildAuthRoute(prefixAuth, authRoute),
@@ -560,7 +560,7 @@ class Kuramanime : MainAPI() {
                 } catch (error: Exception) {
                     Log.e("Kuramanime", "Stream server ${server.label} failed: ${error.message}")
                 }
-                Log.e("Kuramanime", "${server.value}: +${emitted.size - linksBeforeServer} links")
+                Log.e("Kuramanime", "${server.value}: +${emitted.size - sebelum} link")
             }
             emitted.isNotEmpty()
         } catch (error: CancellationException) {
