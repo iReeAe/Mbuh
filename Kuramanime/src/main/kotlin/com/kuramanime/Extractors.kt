@@ -11,6 +11,7 @@ import com.lagradost.cloudstream3.utils.fixUrl
 import com.lagradost.cloudstream3.app
 import com.lagradost.cloudstream3.newSubtitleFile
 import com.lagradost.cloudstream3.extractors.AesHelper
+import com.lagradost.cloudstream3.extractors.ByseSX
 import com.lagradost.cloudstream3.extractors.DoodLaExtractor
 import com.lagradost.cloudstream3.extractors.FilemoonV2
 import com.lagradost.cloudstream3.extractors.Filesim
@@ -48,6 +49,16 @@ class Sunrong : FilemoonV2() {
 class MyvidplayAz : DoodLaExtractor() {
     override var name = "MyVidPlay"
     override var mainUrl = "https://myvidplay.com"
+}
+
+class KuramaByse : ByseSX() {
+    override val name = "Byse"
+    override val mainUrl = "https://bysezejataos.com"
+}
+
+class KuramaPlaymogo : DoodLaExtractor() {
+    override var name = "Playmogo"
+    override var mainUrl = "https://playmogo.com"
 }
 
 class Kuramavip : ExtractorApi() {
