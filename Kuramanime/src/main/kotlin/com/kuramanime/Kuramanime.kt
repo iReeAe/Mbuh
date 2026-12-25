@@ -517,7 +517,7 @@ class Kuramanime : MainAPI() {
             )
 
             val resolvedPage = Regex("""\d+""").find(pageNumber)?.value ?: "1"
-
+            Log.e("Kuramanime", "Server: ${serverOptions.map { "${it.value}=${it.label}" }}")
             serverOptions.forEach { server ->
                 try {
                     val secureUrl = buildString {
@@ -552,6 +552,7 @@ class Kuramanime : MainAPI() {
                     extractEmbeds(secureDocument, server.label)
                     extractFromDocument(secureDocument, server.label)
                     extractFromText(secureResponse.text, server.label)
+                    Log.e("Kuramanime", "${server.value}: total=${emitted.size}, panjang=${secureResponse.text.length}")
                 } catch (error: CancellationException) {
                     throw error
                 } catch (error: Exception) {
